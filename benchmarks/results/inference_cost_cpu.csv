@@ -1,0 +1,5 @@
+device,batch_size,runs,ms_per_batch,ms_per_cell,peak_mem_mb,threads,model_id,label,params_total
+cpu,512,10,17.289,0.03377,,4,rc3_tme_s42,JEPA functional+TME hidden512,6884010
+cpu,512,10,17.891,0.03494,,4,rc3_random_s42,JEPA random+TME hidden512,6884010
+cpu,512,10,9.129,0.01783,,4,rc3_noTME_s42,JEPA functional no-TME hidden512,4939676
+cpu,512,20,4.588,0.00896,,4,pca512_transform,PCA(512) linear transform (CPU BLAS),0

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the public aggregate benchmark results, please cite this repository."
+type: software
+title: "Tex-JEPA: Can JEPA Outperform PCA in Single-Cell Representation Learning?"
+abstract: >-
+  A controlled study of microenvironment-conditioned Joint Embedding Predictive
+  Architecture (JEPA) representations for CD8+ T-cell exhaustion-related
+  expression states, with emphasis on representation geometry, capacity
+  confounding, frozen vs refit probes, multi-seed repeatability and transparent
+  negative results.
+authors:
+  - name: "lhn0821 (GitHub handle; legal name and ORCID to be confirmed by maintainer)"
+version: "1.0.0rc1"
+date-released: "2026-12-28"
+license: MIT
+keywords:
+  - single-cell RNA-seq
+  - JEPA
+  - representation learning
+  - self-supervised learning
+  - tumor microenvironment
+  - T-cell exhaustion
+  - benchmark
+  - evaluation methodology
+  - reproducibility

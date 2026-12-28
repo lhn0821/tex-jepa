@@ -1,0 +1,60 @@
+{
+  "protocol": "revised_test_full_input_frozen_train_fit_probe",
+  "research_iteration": "RC4",
+  "public_release_candidate": "1.0.0rc1",
+  "cohort_status": "previously inspected evaluation cohort (not independent confirmatory)",
+  "primary_endpoint": "selected JEPA (validation-only) minus validation-selected fair PCA on full-input frozen train-fit linear probe, mean over 5 pre-registered seeds",
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "probe_family": "LogisticRegression(class_weight='balanced', solver='lbfgs', max_iter=2000)",
+  "c_selection_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "pca_grid": {
+    "n_components": [
+      10,
+      20,
+      50,
+      100,
+      200,
+      300,
+      512
+    ],
+    "C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "bootstrap": {
+    "unit": "study__sample group / patient",
+    "n_boot": 1000,
+    "seed": 42
+  },
+  "multiple_testing": {
+    "primary": "pre-registered single contrast",
+    "secondary": "Holm step-down",
+    "exploratory": "BH-FDR"
+  },
+  "evidence_levels": {
+    "0": "no observed advantage",
+    "1": "observed",
+    "2": "repeatable across all 5 seeds",
+    "3": "statistically supported with fair protocol and multiplicity",
+    "4": "independent generalization (unavailable)"
+  },
+  "scope_notes": [
+    "Observational computational study; no clinical or causal claims.",
+    "Revised test and external cohorts were previously inspected during research iterations.",
+    "Real human data and model weights are not redistributed in this repository."
+  ]
+}

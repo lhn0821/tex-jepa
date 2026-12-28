@@ -1,0 +1,72 @@
+{
+  "seed": 42,
+  "data": {
+    "demo": false,
+    "h5ad_path": "data/tmeatlas_revised/train.h5ad",
+    "npz_path": "data/demo.npz",
+    "target_cell_type": "CD8_T",
+    "tme_cell_types": [
+      "CD4_T",
+      "Treg",
+      "NK",
+      "Macrophage",
+      "Monocyte",
+      "DC",
+      "B",
+      "CAF",
+      "Endothelial",
+      "Tumor"
+    ],
+    "split_mode": "none",
+    "preprocessing_protocol": "revised",
+    "exclude_label_genes": false,
+    "hvg_top": 0,
+    "min_genes": 0,
+    "max_pct_mt": 100.0,
+    "already_lognormalized": true,
+    "deterministic_eval": true,
+    "standardize_genes": true,
+    "train_frac": 0.7,
+    "val_frac": 0.15,
+    "test_frac": 0.15
+  },
+  "model": {
+    "hidden_dim": 512,
+    "latent_dim": 128,
+    "cell_layers": 3,
+    "tme_layers": 2,
+    "predictor_layers": 3,
+    "dropout": 0.2,
+    "ema_decay": 0.99
+  },
+  "masking": {
+    "strategy": "random",
+    "mask_ratio": 0.5,
+    "n_modules": 42,
+    "module_genes_path": null
+  },
+  "loss": {
+    "lambda_var": 0.0,
+    "lambda_cov": 0.01
+  },
+  "train": {
+    "epochs": 20,
+    "batch_size": 512,
+    "lr": 0.0005,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "precision": "bf16",
+    "device": "auto",
+    "num_workers": 0,
+    "log_every": 100,
+    "ckpt_dir": "checkpoints_benchmark"
+  },
+  "eval": {
+    "probe_epochs": 100,
+    "n_splits": 5,
+    "n_bootstrap": 1000,
+    "bootstrap_seed": 42,
+    "deterministic_eval": true
+  },
+  "_note": "Selected JEPA recipe (random_tme, z_cell readout) for the public research preview. Raw human data are NOT included; point data paths to your locally authorized copy. Validation-only selection chose this family/readout; test data were not read during selection."
+}

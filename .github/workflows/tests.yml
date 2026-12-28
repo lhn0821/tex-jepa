@@ -1,0 +1,57 @@
+name: tests
+
+# Local CI workflow template for the public candidate repository.
+# Not executed on GitHub during local release preparation (no remote, no push).
+# It runs the same public checks validated locally: tests, lint, aggregate summary and CPU demo.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install package and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[full]"
+      - name: Public aggregate traceability summary
+        run: python scripts/analysis/public_benchmark_summary.py
+      - name: Test suite
+        run: pytest -q
+      - name: Lint
+        run: ruff check .
+      - name: CPU synthetic demo
+        run: python examples/quickstart.py --out-dir outputs/demo
+
+  public-hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install lightweight test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy pandas pillow pytest
+      - name: Privacy and website static checks
+        run: pytest -q tests/test_public_privacy.py tests/test_public_website.py tests/test_public_assets_and_docs.py tests/test_public_benchmark_data.py
+        env:
+          PYTHONPATH: src

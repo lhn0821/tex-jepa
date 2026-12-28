@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test/build caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local demo outputs and checkpoints
+outputs/
+checkpoints/
+checkpoints_benchmark/
+results/local/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.h5ad
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# Raw/private data must never enter the public repository
+/data/
+!src/texjepa/data/
+!website/assets/data/
+!benchmarks/results/
+!docs/
+!assets/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local secrets
+.env
+.env.*
+*.pem
+id_rsa*
+id_ed25519*

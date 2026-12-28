@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="26" role="img" aria-label="Status: Research Preview 1.0.0rc1">
+<rect width="356" height="26" rx="5" fill="#eef4f7"/>
+<rect x="0" width="116" height="26" rx="5" fill="#08344f"/>
+<rect x="112" width="4" height="26" fill="#6b7d8a"/>
+<rect x="116" width="240" height="26" rx="5" fill="#e9f1f5"/>
+<text x="58.0" y="17" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">Status</text>
+<text x="236.0" y="17" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" fill="#1c2b36">Research Preview 1.0.0rc1</text>
+</svg>

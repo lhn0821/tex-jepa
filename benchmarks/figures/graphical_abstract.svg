@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="513.36pt" viewBox="0 0 907.2 513.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-28T18:48:43.960422</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 513.36 
+L 907.2 513.36 
+L 907.2 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 40.122 311.0112 
+L 169.578 311.0112 
+Q 176.274 311.0112 176.274 304.3584 
+L 176.274 172.9656 
+Q 176.274 166.3128 169.578 166.3128 
+L 40.122 166.3128 
+Q 33.426 166.3128 33.426 172.9656 
+L 33.426 304.3584 
+Q 33.426 311.0112 40.122 311.0112 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #f8fbfd; stroke: #0072b2; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.586 195.1416 
+L 165.114 195.1416 
+Q 168.462 195.1416 168.462 191.8152 
+L 168.462 177.4008 
+Q 168.462 174.0744 165.114 174.0744 
+L 44.586 174.0744 
+Q 41.238 174.0744 41.238 177.4008 
+L 41.238 191.8152 
+Q 41.238 195.1416 44.586 195.1416 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 215.892 311.0112 
+L 345.348 311.0112 
+Q 352.044 311.0112 352.044 304.3584 
+L 352.044 172.9656 
+Q 352.044 166.3128 345.348 166.3128 
+L 215.892 166.3128 
+Q 209.196 166.3128 209.196 172.9656 
+L 209.196 304.3584 
+Q 209.196 311.0112 215.892 311.0112 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #f8fbfd; stroke: #56b4e9; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 220.356 195.1416 
+L 340.884 195.1416 
+Q 344.232 195.1416 344.232 191.8152 
+L 344.232 177.4008 
+Q 344.232 174.0744 340.884 174.0744 
+L 220.356 174.0744 
+Q 217.008 174.0744 217.008 177.4008 
+L 217.008 191.8152 
+Q 217.008 195.1416 220.356 195.1416 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #56b4e9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 391.662 311.0112 
+L 521.118 311.0112 
+Q 527.814 311.0112 527.814 304.3584 
+L 527.814 172.9656 
+Q 527.814 166.3128 521.118 166.3128 
+L 391.662 166.3128 
+Q 384.966 166.3128 384.966 172.9656 
+L 384.966 304.3584 
+Q 384.966 311.0112 391.662 311.0112 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #f8fbfd; stroke: #009e73; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 396.126 195.1416 
+L 516.654 195.1416 
+Q 520.002 195.1416 520.002 191.8152 
+L 520.002 177.4008 
+Q 520.002 174.0744 516.654 174.0744 
+L 396.126 174.0744 
+Q 392.778 174.0744 392.778 177.4008 
+L 392.778 191.8152 
+Q 392.778 195.1416 396.126 195.1416 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #009e73"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 567.432 311.0112 
+L 696.888 311.0112 
+Q 703.584 311.0112 703.584 304.3584 
+L 703.584 172.9656 
+Q 703.584 166.3128 696.888 166.3128 
+L 567.432 166.3128 
+Q 560.736 166.3128 560.736 172.9656 
+L 560.736 304.3584 
+Q 560.736 311.0112 567.432 311.0112 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #f8fbfd; stroke: #cc79a7; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 571.896 195.1416 
+L 692.424 195.1416 
+Q 695.772 195.1416 695.772 191.8152 
+L 695.772 177.4008 
+Q 695.772 174.0744 692.424 174.0744 
+L 571.896 174.0744 
+Q 568.548 174.0744 568.548 177.4008 
+L 568.548 191.8152 
+Q 568.548 195.1416 571.896 195.1416 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #cc79a7"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 743.202 311.0112 
+L 872.658 311.0112 
+Q 879.354 311.0112 879.354 304.3584 
+L 879.354 172.9656 
+Q 879.354 166.3128 872.658 166.3128 
+L 743.202 166.3128 
+Q 736.506 166.3128 736.506 172.9656 
+L 736.506 304.3584 
+Q 736.506 311.0112 743.202 311.0112 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #f8fbfd; stroke: #e69f00; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 747.666 195.1416 
+L 868.194 195.1416 
+Q 871.542 195.1416 871.542 191.8152 
+L 871.542 177.4008 
+Q 871.542 174.0744 868.194 174.0744 
+L 747.666 174.0744 
+Q 744.318 174.0744 744.318 177.4008 
+L 744.318 191.8152 
+Q 744.318 195.1416 747.666 195.1416 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 179.945275 240.048 
+Q 193.011506 240.048 204.288882 240.048 
+" clip-path="url(#pe9520efab4)" style="fill: none; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 197.888882 236.848 
+L 204.288882 240.048 
+L 197.888882 243.248 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #08344f; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 355.715275 240.048 
+Q 368.781506 240.048 380.058882 240.048 
+" clip-path="url(#pe9520efab4)" style="fill: none; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 373.658882 236.848 
+L 380.058882 240.048 
+L 373.658882 243.248 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #08344f; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 531.485275 240.048 
+Q 544.551506 240.048 555.828882 240.048 
+" clip-path="url(#pe9520efab4)" style="fill: none; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 549.428882 236.848 
+L 555.828882 240.048 
+L 549.428882 243.248 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #08344f; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 707.255275 240.048 
+Q 720.321506 240.048 731.598882 240.048 
+" clip-path="url(#pe9520efab4)" style="fill: none; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 725.198882 236.848 
+L 731.598882 240.048 
+L 725.198882 243.248 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #08344f; stroke: #08344f; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 40.122 444.0672 
+L 867.078 444.0672 
+Q 873.774 444.0672 873.774 437.4144 
+L 873.774 344.8296 
+Q 873.774 338.1768 867.078 338.1768 
+L 40.122 338.1768 
+Q 33.426 338.1768 33.426 344.8296 
+L 33.426 437.4144 
+Q 33.426 444.0672 40.122 444.0672 
+z
+" clip-path="url(#pe9520efab4)" style="fill: #fffdf5; stroke: #e69f00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #08344f" x="35.1" y="48.78" transform="rotate(-0 35.1 48.78)">Tex-JEPA — Controlled evaluation of self-supervised JEPA vs PCA</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b7d8a" x="35.1" y="78.1632" transform="rotate(-0 35.1 78.1632)">Single-cell transcriptomics · Representation geometry · Evaluation methodology</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="104.85" y="186.426633" transform="rotate(-0 104.85 186.426633)">Single-cell Transcriptomics</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(50.307258 243.993094)">Real public TMEAtlas study</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(48.761297 256.143094)">430,966 cells · 3,015 genes</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(50.66543 268.180453)">250 study__sample groups</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="280.62" y="186.426633" transform="rotate(-0 280.62 186.426633)">Self-supervised Learning</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(231.612469 244.024734)">Tex-JEPA: cell encoder +</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(230.053219 256.143094)">TME encoder + predictor</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(227.389711 268.293094)">latent prediction objective</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="456.39" y="186.426633" transform="rotate(-0 456.39 186.426633)">Controlled Benchmarking</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(408.975258 243.993094)">Validation-only fair PCA</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(410.771813 256.143094)">5 pre-registered seeds</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(412.744922 268.293094)">Frozen vs refit probes</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="632.16" y="186.426633" transform="rotate(-0 632.16 186.426633)">Representation Analysis</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(581.118609 243.993094)">Effective rank, spectrum,</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(572.153555 256.143094)">redundancy, CKA, anisotropy,</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(578.364609 268.293094)">capacity-matched controls</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="807.93" y="186.426633" transform="rotate(-0 807.93 186.426633)">Scientific Findings</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(772.696898 244.777781)">Fair PCA 0.831 vs</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(750.394687 256.174734)">selected JEPA 0.811 ± 0.004</text>
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; fill: #1c2b36" transform="translate(752.520305 268.293094)">No uniform JEPA advantage</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #08344f" x="54.63" y="364.788" transform="rotate(-0 54.63 364.788)">What the evidence shows</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="54.63" y="392.508" transform="rotate(-0 54.63 392.508)">• Fairly selected PCA remains the strongest frozen-probe baseline: AUROC 0.831; selected JEPA 0.811 ± 0.004 (5 seeds), Δ −0.020 [−0.045, −0.016].</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="54.63" y="414.1296" transform="rotate(-0 54.63 414.1296)">• JEPA outputs are low-rank / anisotropic (effective rank ~4.9–5.2 / 128) vs PCA(512) 219 / 512; TME gains are partly confounded by capacity.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c2b36" x="54.63" y="435.7512" transform="rotate(-0 54.63 435.7512)">• Revised test / external cohorts were previously inspected; maximum achievable evidence is Level 3, and no Level 4 independent confirmation is claimed.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe9520efab4">
+   <rect x="7.2" y="7.2" width="892.8" height="498.96"/>
+  </clipPath>
+ </defs>
+</svg>

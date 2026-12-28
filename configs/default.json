@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "data": {
+    "demo": true,
+    "h5ad_path": null,
+    "npz_path": "data/demo.npz",
+    "n_patients": 30,
+    "n_cells_per_patient": 600,
+    "n_genes": 2000,
+    "target_cell_type": "CD8_T",
+    "tme_cell_types": ["CD4_T", "Treg", "NK", "Macrophage", "Monocyte", "DC", "B", "CAF", "Endothelial", "Tumor"],
+    "split_mode": "patient",
+    "exclude_label_genes": true,
+    "hvg_top": 3000,
+    "min_genes": 200,
+    "max_pct_mt": 20.0,
+    "train_frac": 0.7,
+    "val_frac": 0.15,
+    "test_frac": 0.15
+  },
+  "model": {
+    "hidden_dim": 512,
+    "latent_dim": 128,
+    "cell_layers": 3,
+    "tme_layers": 2,
+    "predictor_layers": 3,
+    "dropout": 0.1,
+    "ema_decay": 0.99
+  },
+  "masking": {
+    "strategy": "pathway",
+    "mask_ratio": 0.4,
+    "n_modules": 40,
+    "module_genes_path": null
+  },
+  "loss": {
+    "lambda_var": 0.1,
+    "lambda_cov": 0.1
+  },
+  "train": {
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "precision": "bf16",
+    "device": "auto",
+    "num_workers": 0,
+    "log_every": 20,
+    "ckpt_dir": "checkpoints"
+  },
+  "eval": {
+    "probe_epochs": 100,
+    "n_splits": 5
+  }
+}

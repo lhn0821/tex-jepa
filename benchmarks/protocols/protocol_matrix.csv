@@ -1,0 +1,7 @@
+protocol_name,purpose,allowed_claims,forbidden_claims
+training_diagnostics,Monitor training/validation loss on synthetic or authorized training splits,"['synthetic pipeline works', 'training diagnostics']","['held-out performance', 'scientific superiority']"
+within_cohort_grouped_cv,GroupKFold OOF linear probe inside an evaluated cohort,['within-cohort descriptive discrimination with group-aware folds'],"['frozen probe performance', 'independent generalization']"
+held_out_evaluation,Evaluate a frozen representation/probe on a separate held-out split,['held-out evaluation under stated protocol'],"['clinical validity', 'proven patient independence']"
+external_cohort_evaluation,Evaluate on an external cohort with explicitly fitted-on-train baselines,['descriptive external cohort transfer'],['untouched confirmatory generalization']
+frozen_probe_transfer,Fit a probe once on training data and apply unchanged to a target cohort,['frozen probe transfer under stated feature alignment'],"['adaptation-free clinical deployment', 'Level 4 confirmation if cohort previously inspected']"
+in_sample_diagnostic,Diagnostic only; probe fitted on the same cohort,['diagnostic sanity check'],['held-out or confirmatory performance']

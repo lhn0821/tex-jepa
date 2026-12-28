@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tex-jepa"
+version = "1.0.0rc1"
+description = "Can JEPA outperform PCA? A controlled benchmark of single-cell representation learning, representation geometry, and evaluation bias"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "lhn0821" }]
+keywords = [
+    "single-cell",
+    "JEPA",
+    "T-cell-exhaustion",
+    "tumor-microenvironment",
+    "bioinformatics",
+    "benchmark",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "torch>=2.1",
+    "tqdm>=4.65",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+data = ["anndata>=0.10", "h5py>=3.9", "pandas>=2.0"]
+viz = ["matplotlib>=3.7"]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.5",
+    "nbformat>=5.9",
+    "nbclient>=0.9",
+    "ipykernel>=6.25",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "anndata>=0.10",
+    "h5py>=3.9",
+]
+full = [
+    "anndata>=0.10",
+    "h5py>=3.9",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "pytest>=7.4",
+    "ruff>=0.5",
+    "nbformat>=5.9",
+    "nbclient>=0.9",
+    "ipykernel>=6.25",
+]
+
+[project.scripts]
+texjepa = "texjepa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

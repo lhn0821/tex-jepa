@@ -1,0 +1,2 @@
+model_id,seed,dataset,condition,protocol,parameter_count,runtime_sec,auroc,auprc,accuracy,balanced_accuracy,macro_f1,precision,recall,spearman_score,n_cells
+supervised_mlp_seed42,42,revised_test_previously_inspected,full_input,supervised_direct_train_fit,1616144,16.49,0.8004637642213361,0.7279210450808875,0.7409227181878747,0.7153469706439906,0.717891538127654,0.6572871572871573,0.6184657162253904,0.559615236308563,12008

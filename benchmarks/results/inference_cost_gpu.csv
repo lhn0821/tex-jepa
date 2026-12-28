@@ -1,0 +1,8 @@
+device,batch_size,runs,ms_per_batch,ms_per_cell,peak_mem_mb,threads,model_id,label,params_total
+cuda,512,10,0.237,0.00046,54.302734375,1,rc3_tme_s42,JEPA functional+TME hidden512,6884010
+cuda,512,10,0.229,0.00045,54.400390625,1,rc3_random_s42,JEPA random+TME hidden512,6884010
+cuda,512,10,0.163,0.00032,46.73291015625,1,rc3_noTME_s42,JEPA functional no-TME hidden512,4939676
+cuda,512,10,0.164,0.00032,59.96728515625,1,rc4_capacity_noTME_cap736_s42,JEPA no-TME capacity-matched hidden736 (primary),8084412
+cuda,512,10,0.164,0.00032,54.36865234375,1,rc4_capacity_noTME_cap656_s42,JEPA no-TME total-matched hidden656 (secondary),6892172
+cuda,512,10,0.068,0.00013,37.32373046875,1,ae_seed42,AutoEncoder hidden512/latent128,4016853
+cpu,512,20,3.283,0.00641,,1,pca512_transform,PCA(512) linear transform (CPU BLAS),0
