@@ -8,7 +8,7 @@
 
 - JEPA outputs have much lower entropy-based effective rank than their nominal width: predictor `z` **4.86 / 128**, cell `z_cell` **5.23 / 128**, while PCA(512) has **219.14 / 512**, PCA(50) **13.34 / 50** and AutoEncoder latent **36.27 / 128**.
 - Across the measured JEPA 128-d outputs, top-10 spectral energy is high (about 0.97–0.996), mean pairwise cosine is substantial (about 0.58–0.74; functional+TME seed42: 0.709 for `z`, 0.684 for `z_cell`; random+TME seed42 `z_cell`: 0.582) and mean absolute off-diagonal correlation is elevated (about 0.34–0.41), consistent with anisotropic / redundant geometry.
-- No dimensions have variance below 1e-8 in the measured outputs; this is better described as severe anisotropy / partial collapse-like compression, **not** complete rank-1 collapse.
+- No dimensions have variance below 1e-8 in the measured outputs; this is better described as severe anisotropy / partial collapse-like compression, with effective rank above one.
 
 ## How to run
 

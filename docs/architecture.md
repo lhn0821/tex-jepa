@@ -9,7 +9,7 @@
 1. **Expression input**: standardized log-normalized expression vectors over the gene panel (reference benchmark: 3,015 genes, clipped to [-10, 10]).
 2. **Gene masking**: context view with a deterministic per-cell mask (functional-module or random masking; nominal 50% context). Target view is the unmasked expression vector.
 3. **Cell Encoder**: MLP `n_genes → hidden_dim → hidden_dim → latent_dim` with LayerNorm, GELU and dropout. Reference: hidden 512, latent 128. L2-normalized output is `z_cell`.
-4. **Target Encoder**: EMA copy of the cell encoder with no gradient; produces target latent for the prediction objective.
+4. **Target Encoder**: EMA copy of the cell encoder with stop-gradient; produces target latent for the prediction objective.
 5. **TME Encoder** (optional): MLP `n_genes → 512 → 512 → 128` applied to sample-level TME mean-expression profiles; L2-normalized output `z_tme`.
 6. **Predictor**: takes `concat(z_cell, z_tme)` (input 256 when TME enabled; 128 when disabled) through an MLP to output `z ∈ R^128`.
 7. **Objective**: latent prediction loss between predictor output and target latent plus variance/covariance regularization (VICReg-style terms; reference `lambda_var=0`, `lambda_cov=0.01`, but see configs for current values).
@@ -17,7 +17,7 @@
 
 ## Important distinction: z_cell vs z
 
-- `z_cell` = cell-encoder output. It does **not** use TME input by construction. TME shuffle/zero cannot change it.
+- `z_cell` = cell-encoder output. Its inputs come exclusively from the cell expression profile. TME shuffle/zero cannot change it.
 - `z` = predictor output. It combines cell and TME latents when TME is enabled; TME ablations can affect `z`.
 
 ## Capacity confounding

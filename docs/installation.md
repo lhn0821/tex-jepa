@@ -47,4 +47,4 @@ Expected version for this candidate: `1.0.0rc1`.
 
 ## Real-data usage
 
-Real human data are not included. To use authorized local TMEAtlas/GEO data, set paths in a copy of `configs/benchmark/tmeatlas_v6_revised.json` and follow `docs/datasets.md` and `docs/reproducibility.md`. Never commit raw data or patient-level materials to this repository.
+Human data remain with their providers. To use authorized local TMEAtlas/GEO data, set paths in a copy of `configs/benchmark/tmeatlas_v6_revised.json` and follow `docs/datasets.md` and `docs/reproducibility.md`. Never commit raw data or patient-level materials to this repository.

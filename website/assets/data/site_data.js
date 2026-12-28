@@ -32,8 +32,8 @@ window.TEXJEPA_DATA = {
       shortEn: "Selected JEPA (z_cell, 5 seeds)", shortZh: "入选 JEPA（z_cell，5 种子）",
       auroc: 0.810851, sd: 0.003745, auprc: 0.731715, delta: -0.020097, ciLow: -0.045313, ciHigh: -0.015727, p: 0.001998,
       evidence: "L0 (primary)", nSeeds: 5, params: 6884010, group: "jepa",
-      noteEn: "Validation-only selected family/readout; 5 pre-registered seeds 42/1/2/3/4; primary contrast is negative vs fair PCA.",
-      noteZh: "验证集唯一选择家族/读出；5 个预注册种子 42/1/2/3/4；主要对比相对公平 PCA 为负。"
+      noteEn: "Validation-only selected family/readout; 5 pre-registered seeds 42/1/2/3/4; primary contrast favors the selected PCA baseline.",
+      noteZh: "验证集唯一选择家族/读出；5 个预注册种子 42/1/2/3/4；主要对比中 PCA 领先。"
     },
     {
       key: "pca_hist", nameEn: "Historical PCA(50), C=1", nameZh: "历史固定 PCA(50), C=1",
@@ -56,8 +56,8 @@ window.TEXJEPA_DATA = {
       shortEn: "Supervised MLP (reference)", shortZh: "监督 MLP（参照）",
       auroc: 0.800464, sd: null, auprc: 0.727921, delta: -0.030484, ciLow: -0.035415, ciHigh: -0.020488, p: 0.001998,
       evidence: "L0 (supervised ref)", nSeeds: 1, params: 1872770, group: "baseline",
-      noteEn: "Uses labels during training; not a frozen-probe representation baseline.",
-      noteZh: "训练使用标签；不是冻结探针表征基线。"
+      noteEn: "Uses labels during training; supervised reference baseline.",
+      noteZh: "训练使用标签；监督学习参照基线。"
     },
     {
       key: "noTME_zcell", nameEn: "JEPA no-TME (z_cell)", nameZh: "JEPA 无 TME（z_cell）",

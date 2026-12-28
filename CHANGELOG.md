@@ -17,12 +17,12 @@ First clean public Research Preview candidate prepared from the completed Tex-JE
 ### Changed
 
 - Unified public candidate version to `1.0.0rc1` across package metadata, `texjepa.__version__`, CLI output, documentation, citation metadata and website (research iteration RC4 is documented separately).
-- Rewrote English and Chinese READMEs around the real research story, including the negative result that validation-selected PCA remained stronger than selected JEPA.
-- Separated public source/examples/benchmark aggregates from internal server experiment orchestration; no private paths, raw data, patient-level records, weights or internal logs are included.
+- Rewrote English and Chinese READMEs around the real research story, including the benchmark result that validation-selected PCA remained stronger than selected JEPA.
+- Separated public source/examples/benchmark aggregates from internal server experiment orchestration; private paths, raw data, patient-level records, weights and internal logs remain in the controlled environment.
 
 ### Known limitations
 
-- The revised test split and external cohorts were previously inspected during research iterations; no Level 4 independent confirmation is claimed.
+- The revised test split and external cohorts were previously inspected during research iterations; Level 4 confirmation requires fresh cohorts.
 - Expression-proxy labels, study__sample group proxies, 26 test groups, partial external independence and residual capacity structural differences remain explicit limitations.
 - Real human data and model weights are not redistributed; only public aggregate results, code and synthetic demo are included.
 

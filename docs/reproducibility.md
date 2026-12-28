@@ -10,7 +10,7 @@
 - **Public report**: `docs/research_report.md` / PDF and Chinese counterpart.
 - **Website**: serve the repository root over localhost and open `/website/index.html` (no public deployment).
 
-## What requires authorized local data (not included)
+## What requires authorized local data (provided by the researcher)
 
 - Re-running training/evaluation on real TMEAtlas revised data or external cohorts requires obtaining the original data from official providers and preparing split-first inputs following `docs/datasets.md`.
 - Real model checkpoints are not included; training runs are deterministic on CPU/GPU with fixed seeds in configs, but shared-hardware timing may vary.

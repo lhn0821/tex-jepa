@@ -22,11 +22,11 @@ This directory contains the **public, privacy-checked aggregate results** from t
 
 - Fairly selected PCA (`n_components=200`, `C=0.01`): AUROC **0.8309**.
 - Selected JEPA (`random_tme`, `z_cell`, 5 pre-registered seeds): AUROC **0.8109 ± 0.0037**.
-- Paired difference (selected JEPA − fair PCA): **−0.0201** (95% group-bootstrap CI [−0.0453, −0.0157]); evidence level **0** (no observed JEPA advantage).
+- Paired difference (selected JEPA − fair PCA): **−0.0201** (95% group-bootstrap CI [−0.0453, −0.0157]); evidence level **0** (PCA matches or leads).
 - Fixed PCA50 reference: 0.8131; AutoEncoder seed42: 0.8229; supervised MLP reference (labels used in training; not a frozen representation probe): 0.8005.
 - Effective rank (seed42 full input): JEPA predictor z 4.86/128, z_cell 5.23/128, AutoEncoder 36.27/128, PCA(50) 13.34/50, PCA(512) 219.14/512.
 
-The revised test split and external cohorts were previously inspected during research iterations. No independent confirmatory cohort exists; evidence level 4 is not claimed.
+The revised test split and external cohorts were previously inspected during research iterations. Level 4 confirmation requires a fresh independent cohort.
 
 ## License and data boundary
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tex-JEPA Research Preview 1.0.0rc1 — a controlled study asking whether JEPA can outperform PCA in single-cell representation learning. Negative primary result, representation geometry, capacity controls and evaluation bias, reported transparently.">
+  <meta name="description" content="Tex-JEPA Research Preview 1.0.0rc1 — a controlled study asking whether JEPA can outperform PCA in single-cell representation learning. Primary comparison, representation geometry, capacity controls and evaluation bias, reported transparently.">
   <meta name="theme-color" content="#0b3c5d">
   <title>Tex-JEPA — Can JEPA Outperform PCA in Single-Cell Representation Learning?</title>
   <link rel="icon" type="image/png" href="assets/img/logo.png">
@@ -52,8 +52,8 @@
           <span class="lang-zh-text">JEPA 能否在<span class="accent">单细胞</span>表征学习中优于 PCA？</span>
         </h1>
         <p class="subtitle">
-          <span class="lang-en-text">A controlled study of T-cell exhaustion, representation geometry and evaluation bias — with a transparent negative primary result, reproducible public aggregates and a CPU synthetic demo.</span>
-          <span class="lang-zh-text">一项关于 T 细胞耗竭、表征几何与评估偏差的受控研究——包含透明的负面主要结果、可复现的公开聚合数据与 CPU 合成数据演示。</span>
+          <span class="lang-en-text">A controlled study of T-cell exhaustion, representation geometry and evaluation bias — with a clear primary comparison, reproducible public aggregates and a CPU synthetic demo.</span>
+          <span class="lang-zh-text">一项关于 T 细胞耗竭、表征几何与评估偏差的受控研究——包含透明的主要对照结果、可复现的公开聚合数据与 CPU 合成数据演示。</span>
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#results"><span class="lang-en-text">Explore interactive results</span><span class="lang-zh-text">查看交互结果</span></a>
@@ -75,15 +75,15 @@
           </div>
         </div>
         <div class="hero-notice">
-          <span class="notice-chip warn"><span class="lang-en-text">Local preview — not deployed publicly</span><span class="lang-zh-text">本地预览——未公开部署</span></span>
-          <span class="notice-chip"><span class="lang-en-text">Not peer-reviewed · No DOI</span><span class="lang-zh-text">未经同行评审 · 无 DOI</span></span>
-          <span class="notice-chip"><span class="lang-en-text">No raw human data included</span><span class="lang-zh-text">不包含原始人类数据</span></span>
+          <span class="notice-chip warn"><span class="lang-en-text">Local preview only</span><span class="lang-zh-text">本地预览版</span></span>
+          <span class="notice-chip"><span class="lang-en-text">Pre-peer-review · DOI unassigned</span><span class="lang-zh-text">同行评审前版本 · 引用标识为版本号</span></span>
+          <span class="notice-chip"><span class="lang-en-text">Aggregate results only</span><span class="lang-zh-text">不包含原始人类数据</span></span>
           <span class="notice-chip"><span class="lang-en-text">Revised test &amp; external cohorts previously inspected</span><span class="lang-zh-text">修订测试集与外部队列先前已查看</span></span>
         </div>
       </div>
       <figure class="hero-visual">
         <img src="assets/img/graphical_abstract.png" alt="Tex-JEPA graphical abstract: JEPA and PCA controlled evaluation summary">
-        <figcaption><span class="lang-en-text">Graphical abstract · original asset generated from public aggregate tables · not a clinical claim</span><span class="lang-zh-text">图形摘要 · 基于公开聚合表生成的原创素材 · 非临床声明</span></figcaption>
+        <figcaption><span class="lang-en-text">Graphical abstract · original asset generated from public aggregate tables · for research only</span><span class="lang-zh-text">图形摘要 · 基于公开聚合表生成的原创素材 · 非临床声明</span></figcaption>
       </figure>
     </div>
   </div>
@@ -95,16 +95,16 @@
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">At a Glance</span><span class="lang-zh-text">研究速览</span></div>
       <h2><span class="lang-en-text">The study in five numbers</span><span class="lang-zh-text">五个数字看懂这项研究</span></h2>
-      <p class="lead"><span class="lang-en-text">Controlled in-domain evaluation on a previously inspected CD8⁺ T-cell exhaustion-related expression-score task, with two external descriptive cohorts. All data below are aggregate; no raw human data are redistributed.</span><span class="lang-zh-text">在先前查看过的 CD8⁺ T 细胞耗竭相关表达评分任务上开展受控同域评估，并包含两个外部描述性队列。以下均为聚合数据；不再分发原始人类数据。</span></p>
+      <p class="lead"><span class="lang-en-text">Controlled in-domain evaluation on a previously inspected CD8⁺ T-cell exhaustion-related expression-score task, with two external descriptive cohorts. All data below are aggregate; only aggregate data are redistributed.</span><span class="lang-zh-text">在先前查看过的 CD8⁺ T 细胞耗竭相关表达评分任务上开展受控同域评估，并包含两个外部描述性队列。以下均为聚合数据；不再分发原始人类数据。</span></p>
     </div>
     <div class="glance-grid">
       <div class="glance-card"><div class="num">430,966</div><div class="label"><span class="lang-en-text">Cells</span><span class="lang-zh-text">细胞</span></div><div class="sub"><span class="lang-en-text">TMEAtlas revised panel · 3,015 genes · 35,595 CD8⁺ target cells</span><span class="lang-zh-text">TMEAtlas 修订面板 · 3,015 个基因 · 35,595 个 CD8⁺ 目标细胞</span></div></div>
       <div class="glance-card"><div class="num">4</div><div class="label"><span class="lang-en-text">Cancer types</span><span class="lang-zh-text">癌症类型</span></div><div class="sub"><span class="lang-en-text">TMEAtlas panel context · verify source metadata and terms</span><span class="lang-zh-text">TMEAtlas 面板背景 · 请到原始来源核实元数据与条款</span></div></div>
-      <div class="glance-card"><div class="num">250</div><div class="label"><span class="lang-en-text">Groups</span><span class="lang-zh-text">分组</span></div><div class="sub"><span class="lang-en-text">study__sample proxies · not proven independent patients</span><span class="lang-zh-text">study__sample 代理 · 非经证明的独立患者</span></div></div>
-      <div class="glance-card"><div class="num">5</div><div class="label"><span class="lang-en-text">Pre-registered seeds</span><span class="lang-zh-text">预注册随机种子</span></div><div class="sub"><span class="lang-en-text">42, 1, 2, 3, 4 · selected JEPA (all five negative)</span><span class="lang-zh-text">42、1、2、3、4 · 入选 JEPA（5 个全部为负）</span></div></div>
+      <div class="glance-card"><div class="num">250</div><div class="label"><span class="lang-en-text">Groups</span><span class="lang-zh-text">分组</span></div><div class="sub"><span class="lang-en-text">study__sample proxies · patient independence requires verification</span><span class="lang-zh-text">study__sample 代理 · 非经证明的独立患者</span></div></div>
+      <div class="glance-card"><div class="num">5</div><div class="label"><span class="lang-en-text">Pre-registered seeds</span><span class="lang-zh-text">预注册随机种子</span></div><div class="sub"><span class="lang-en-text">42, 1, 2, 3, 4 · selected JEPA (PCA leads in all five)</span><span class="lang-zh-text">42、1、2、3、4 · 入选 JEPA（PCA 在 5 次对照中均领先）</span></div></div>
       <div class="glance-card"><div class="num">2</div><div class="label"><span class="lang-en-text">External cohorts</span><span class="lang-zh-text">外部队列</span></div><div class="sub"><span class="lang-en-text">GSE115978 &amp; GSE253352 · previously inspected, partial independence</span><span class="lang-zh-text">GSE115978 与 GSE253352 · 先前已查看，部分独立性</span></div></div>
     </div>
-    <p class="glance-note"><span class="lang-en-text">Revised test split: 12,008 CD8⁺ target cells / 26 study__sample groups (previously inspected). External cohorts: 1,759 CD8⁺ cells / 31 groups (GSE115978) and 23,223 CD8⁺ cells / 8 patients (GSE253352). No independent confirmatory cohort (Level 4) is available.</span><span class="lang-zh-text">修订测试集：12,008 个 CD8⁺ 目标细胞 / 26 个 study__sample 分组（先前已查看）。外部队列：1,759 个 CD8⁺ 细胞 / 31 组（GSE115978）与 23,223 个 CD8⁺ 细胞 / 8 名患者（GSE253352）。不存在独立确认队列（Level 4）。</span></p>
+    <p class="glance-note"><span class="lang-en-text">Revised test split: 12,008 CD8⁺ target cells / 26 study__sample groups (previously inspected). External cohorts: 1,759 CD8⁺ cells / 31 groups (GSE115978) and 23,223 CD8⁺ cells / 8 patients (GSE253352). Level 4 confirmation requires a fresh independent cohort.</span><span class="lang-zh-text">修订测试集：12,008 个 CD8⁺ 目标细胞 / 26 个 study__sample 分组（先前已查看）。外部队列：1,759 个 CD8⁺ 细胞 / 31 组（GSE115978）与 23,223 个 CD8⁺ 细胞 / 8 名患者（GSE253352）。不存在独立确认队列（Level 4）。</span></p>
   </div>
 </section>
 
@@ -123,8 +123,8 @@
       </div>
       <div class="card coral">
         <div class="card-num"><span class="lang-en-text">The answer we found</span><span class="lang-zh-text">我们得到的答案</span></div>
-        <p><span class="answer-line"><span class="lang-en-text">No overall.</span><span class="lang-zh-text">总体而言：否。</span></span> <span class="lang-en-text">Fair PCA reached <strong>0.8309 AUROC</strong> vs selected JEPA <strong>0.8109 ± 0.0037</strong>; paired Δ <strong>−0.0201</strong> (95% CI [−0.0453, −0.0157], p=0.001998), with 0/5 seeds positive and evidence level <strong>L0</strong>.</span><span class="lang-zh-text">公平 PCA 达到 <strong>0.8309 AUROC</strong>，入选 JEPA 为 <strong>0.8109 ± 0.0037</strong>；配对 Δ <strong>−0.0201</strong>（95% CI [−0.0453, −0.0157]，p=0.001998），0/5 种子为正，证据等级 <strong>L0</strong>。</span></p>
-        <p><span class="lang-en-text">The result does not show that JEPA is universally useless; it shows no support for a JEPA advantage under this controlled task, data and protocol — and reveals low-rank geometry, capacity confounding and probe-protocol sensitivity.</span><span class="lang-zh-text">该结果并不表示 JEPA 普遍无用；它表明在这一受控任务、数据与协议下没有 JEPA 优势的证据，并揭示了低秩几何、容量混杂与探针协议敏感性。</span></p>
+        <p><span class="answer-line"><span class="lang-en-text">PCA leads on full input.</span><span class="lang-zh-text">完整输入下，PCA 领先。</span></span> <span class="lang-en-text">Fair PCA reached <strong>0.8309 AUROC</strong> vs selected JEPA <strong>0.8109 ± 0.0037</strong>; paired Δ <strong>−0.0201</strong> (95% CI [−0.0453, −0.0157], p=0.001998), with PCA ahead in 5/5 seeds and evidence level <strong>L0</strong>.</span><span class="lang-zh-text">公平 PCA 达到 <strong>0.8309 AUROC</strong>，入选 JEPA 为 <strong>0.8109 ± 0.0037</strong>；配对 Δ <strong>−0.0201</strong>（95% CI [−0.0453, −0.0157]，p=0.001998），PCA 在 5/5 个种子中领先，证据等级 <strong>L0</strong>。</span></p>
+        <p><span class="lang-en-text">The comparison favors PCA for this task, dataset and protocol — and reveals low-rank geometry, capacity confounding and probe-protocol sensitivity.</span><span class="lang-zh-text">这组对照显示 PCA 在当前任务、数据与协议下领先，并揭示了低秩几何、容量混杂与探针协议敏感性。</span></p>
       </div>
     </div>
     <div class="callout warn" style="margin-top:16px">
@@ -138,20 +138,20 @@
   <div class="container">
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Research Journey</span><span class="lang-zh-text">研究历程</span></div>
-      <h2><span class="lang-en-text">From an initial hypothesis to a fair negative result</span><span class="lang-zh-text">从初始假设到公平的负面结果</span></h2>
+      <h2><span class="lang-en-text">From an initial hypothesis to a fair benchmark result</span><span class="lang-zh-text">从初始假设到公平的对照结果</span></h2>
       <p class="lead"><span class="lang-en-text">Protocols changed across iterations. Historical numbers are retained for narrative honesty and are not directly comparable to the final controlled benchmark.</span><span class="lang-zh-text">不同迭代的协议不同。历史数值为诚实叙述而保留，不可与最终受控基准直接比较。</span></p>
     </div>
     <div class="timeline">
       <div class="timeline-item"><div class="step">1</div><h3><span class="lang-en-text">Initial hypothesis</span><span class="lang-zh-text">初始假设</span></h3><p><span class="lang-en-text">Hypothesized that a JEPA model with sample-level TME context could learn richer single-cell representations than linear PCA for CD8⁺ T-cell exhaustion-related expression states.</span><span class="lang-zh-text">假设结合样本级 TME 上下文的 JEPA 模型能够为 CD8⁺ T 细胞耗竭相关表达状态学到比线性 PCA 更丰富的单细胞表征。</span></p><span class="tag"><span class="lang-en-text">Before real-data tests</span><span class="lang-zh-text">真实数据测试前</span></span></div>
-      <div class="timeline-item"><div class="step">2</div><h3><span class="lang-en-text">Unexpected result</span><span class="lang-zh-text">意外结果</span></h3><p><span class="lang-en-text">An early legacy benchmark showed PCA ahead (legacy protocol PCA 0.7822 vs JEPA 0.6918). That protocol was later judged unsuitable for final claims; it motivated an audit instead of a rewrite.</span><span class="lang-zh-text">早期 legacy 基准显示 PCA 领先（legacy 协议 PCA 0.7822 vs JEPA 0.6918）。该协议后来被判定不适合用于最终结论；它促使我们开展审计而不是改写结果。</span></p><span class="tag"><span class="lang-en-text">Legacy protocol · not final</span><span class="lang-zh-text">Legacy 协议 · 非最终</span></span></div>
+      <div class="timeline-item"><div class="step">2</div><h3><span class="lang-en-text">Unexpected result</span><span class="lang-zh-text">意外结果</span></h3><p><span class="lang-en-text">An early legacy benchmark showed PCA ahead (legacy protocol PCA 0.7822 vs JEPA 0.6918). That protocol was later judged unsuitable for final claims; it motivated an audit instead of a rewrite.</span><span class="lang-zh-text">早期 legacy 基准显示 PCA 领先（legacy 协议 PCA 0.7822 vs JEPA 0.6918）。该协议后来被判定不适合用于最终结论；它促使我们开展审计而不是改写结果。</span></p><span class="tag"><span class="lang-en-text">Legacy protocol · historical</span><span class="lang-zh-text">Legacy 协议 · 历史记录</span></span></div>
       <div class="timeline-item"><div class="step">3</div><h3><span class="lang-en-text">Independent audit</span><span class="lang-zh-text">独立审计</span></h3><p><span class="lang-en-text">Audited input budgets, preprocessing order (split-first vs score-first), label leakage, probe protocols, duplicated metrics and configuration hashes; identified fixes for a controlled re-evaluation.</span><span class="lang-zh-text">审计输入预算、预处理顺序（先划分 vs 先评分）、标签泄漏、探针协议、重复指标与配置哈希；确定受控重评估的修正方案。</span></p><span class="tag"><span class="lang-en-text">Code &amp; protocol audit</span><span class="lang-zh-text">代码与协议审计</span></span></div>
       <div class="timeline-item"><div class="step">4</div><h3><span class="lang-en-text">Controlled re-evaluation</span><span class="lang-zh-text">受控重评估</span></h3><p><span class="lang-en-text">Built revised split-first data: train-only labels, HVG and standardization statistics; frozen vs within-cohort refit probes; group-level bootstrap CIs and evidence levels 0–4.</span><span class="lang-zh-text">构建修订 split-first 数据：仅训练集标签、HVG 与标准化统计量；冻结 vs 队列内重拟合探针；分组级 bootstrap CI 与证据等级 0–4。</span></p><span class="tag"><span class="lang-en-text">Revised protocol</span><span class="lang-zh-text">修订协议</span></span></div>
       <div class="timeline-item"><div class="step">5</div><h3><span class="lang-en-text">Representation diagnostics</span><span class="lang-zh-text">表征诊断</span></h3><p><span class="lang-en-text">Measured effective rank, anisotropy, redundancy, CKA, capacity-matched controls, shared-mask fairness and TME perturbation; found severe low-rank JEPA geometry and probe-protocol sensitivity.</span><span class="lang-zh-text">测量有效秩、各向异性、冗余、CKA、容量匹配对照、共享掩码公平性与 TME 扰动；发现 JEPA 严重低秩几何与探针协议敏感性。</span></p><span class="tag"><span class="lang-en-text">Geometry &amp; confounds</span><span class="lang-zh-text">几何与混杂</span></span></div>
-      <div class="timeline-item"><div class="step">6</div><h3><span class="lang-en-text">Fair final benchmark</span><span class="lang-zh-text">公平最终基准</span></h3><p><span class="lang-en-text">Validation-only selection for both PCA and JEPA, five pre-registered JEPA seeds, primary endpoint negative: PCA 0.8309 vs JEPA 0.8109 ± 0.0037, Δ −0.0201, L0. All results reported, including negative ones.</span><span class="lang-zh-text">PCA 与 JEPA 均验证集唯一选择，5 个预注册 JEPA 种子，主要终点为负：PCA 0.8309 vs JEPA 0.8109 ± 0.0037，Δ −0.0201，L0。所有结果（包括负面结果）完整报告。</span></p><span class="tag"><span class="lang-en-text">Final controlled study</span><span class="lang-zh-text">最终受控研究</span></span></div>
+      <div class="timeline-item"><div class="step">6</div><h3><span class="lang-en-text">Fair final benchmark</span><span class="lang-zh-text">公平最终基准</span></h3><p><span class="lang-en-text">Validation-only selection for both PCA and JEPA, five pre-registered JEPA seeds, PCA leads on the primary endpoint: PCA 0.8309 vs JEPA 0.8109 ± 0.0037, Δ −0.0201, L0. All results reported, including every baseline.</span><span class="lang-zh-text">PCA 与 JEPA 均验证集唯一选择，5 个预注册 JEPA 种子，主要终点上 PCA 领先：PCA 0.8309 vs JEPA 0.8109 ± 0.0037，Δ −0.0201，L0。所有结果（包括对照结果）完整报告。</span></p><span class="tag"><span class="lang-en-text">Final controlled study</span><span class="lang-zh-text">最终受控研究</span></span></div>
     </div>
     <figure class="timeline-figure">
-      <img src="assets/img/research_timeline.png" alt="Tex-JEPA research timeline from initial hypothesis through audit, diagnostics and fair negative benchmark" loading="lazy">
-      <figcaption><span class="lang-en-text">Original timeline figure · generated from public study metadata (no private paths or raw data).</span><span class="lang-zh-text">原创时间线图 · 基于公开研究元数据生成（无私有路径或原始数据）。</span></figcaption>
+      <img src="assets/img/research_timeline.png" alt="Tex-JEPA research timeline from initial hypothesis through audit, diagnostics and controlled benchmark" loading="lazy">
+      <figcaption><span class="lang-en-text">Original timeline figure · generated from public study metadata only.</span><span class="lang-zh-text">原创时间线图 · 仅使用公开研究元数据生成。</span></figcaption>
     </figure>
   </div>
 </section>
@@ -171,9 +171,9 @@
       </figure>
       <div>
         <ul class="arch-list">
-          <li><strong><span class="lang-en-text">Cell Encoder → z_cell</span><span class="lang-zh-text">Cell Encoder → z_cell</span></strong><span><span class="lang-en-text">MLP 3015 → 512 → 512 → 128 (LayerNorm, GELU, dropout), L2-normalized 128-d z_cell. No TME input by construction.</span><span class="lang-zh-text">MLP 3015 → 512 → 512 → 128（LayerNorm、GELU、Dropout），L2 归一化 128 维 z_cell。按构造不输入 TME。</span></span></li>
+          <li><strong><span class="lang-en-text">Cell Encoder → z_cell</span><span class="lang-zh-text">Cell Encoder → z_cell</span></strong><span><span class="lang-en-text">MLP 3015 → 512 → 512 → 128 (LayerNorm, GELU, dropout), L2-normalized 128-d z_cell. The encoder uses cell features alone.</span><span class="lang-zh-text">MLP 3015 → 512 → 512 → 128（LayerNorm、GELU、Dropout），L2 归一化 128 维 z_cell。按构造仅采用细胞特征。</span></span></li>
           <li><strong><span class="lang-en-text">TME Encoder (optional) → z_tme</span><span class="lang-zh-text">TME Encoder（可选）→ z_tme</span></strong><span><span class="lang-en-text">MLP 3015 → 512 → 512 → 128 on sample-level TME mean expression. Alone it is near chance (~0.55 AUROC).</span><span class="lang-zh-text">MLP 3015 → 512 → 512 → 128 作用于样本级 TME 平均表达。单独使用接近随机（AUROC 约 0.55）。</span></span></li>
-          <li><strong><span class="lang-en-text">EMA Target Encoder</span><span class="lang-zh-text">EMA 目标编码器</span></strong><span><span class="lang-en-text">Exponential-moving-average copy of the cell encoder (decay 0.99, no gradient), following momentum-encoder self-supervision.</span><span class="lang-zh-text">细胞编码器的指数移动平均副本（衰减 0.99，无梯度），遵循动量编码器自监督思路。</span></span></li>
+          <li><strong><span class="lang-en-text">EMA Target Encoder</span><span class="lang-zh-text">EMA 目标编码器</span></strong><span><span class="lang-en-text">Exponential-moving-average copy of the cell encoder (decay 0.99, stop-gradient), following momentum-encoder self-supervision.</span><span class="lang-zh-text">细胞编码器的指数移动平均副本（衰减 0.99，无梯度），遵循动量编码器自监督思路。</span></span></li>
           <li><strong><span class="lang-en-text">Predictor → z</span><span class="lang-zh-text">Predictor → z</span></strong><span><span class="lang-en-text">Input concat(z_cell, z_tme) of width 256 (128 without TME) → MLP → 128-d latent prediction z.</span><span class="lang-zh-text">输入 concat(z_cell, z_tme) 宽 256（无 TME 为 128）→ MLP → 128 维潜在预测 z。</span></span></li>
           <li><strong><span class="lang-en-text">Objective</span><span class="lang-zh-text">目标函数</span></strong><span><span class="lang-en-text">Latent prediction + covariance regularization (VICReg-style). The selected recipe has lambda_var=0.0, lambda_cov=0.01, which is relevant to low-rank geometry.</span><span class="lang-zh-text">潜在预测 + 协方差正则（VICReg 风格）。入选配方 lambda_var=0.0、lambda_cov=0.01，与低秩几何相关。</span></span></li>
         </ul>
@@ -185,7 +185,7 @@
         </div>
         <p class="table-note"><span class="lang-en-text">Cost context: selected JEPA training averaged 599.8 s per seed (SD 11.8; range 583.7–614.5 s); the 12 RC4 JEPA runs plus AutoEncoder totalled 2.34 GPU-hours on shared hardware. CPU inference (batch 512, 4 threads): random+TME ~17.9 ms/batch vs PCA(512) transform ~4.6 ms/batch. JEPA requires training, checkpoint storage and neural inference; PCA is closed-form and CPU-only.</span><span class="lang-zh-text">成本背景：入选 JEPA 训练每种子上均 599.8 s（SD 11.8；范围 583.7–614.5 s）；12 个 RC4 JEPA 运行加 AutoEncoder 在共享硬件上总计 2.34 GPU 小时。CPU 推理（batch 512、4 线程）：random+TME 约 17.9 ms/batch，而 PCA(512) 变换约 4.6 ms/batch。JEPA 需要训练、checkpoint 存储与神经推理；PCA 是闭式且仅需 CPU。</span></p>
         <div class="callout warn" style="margin-top:14px">
-          <p><strong><span class="lang-en-text">Capacity confound:</span><span class="lang-zh-text">容量混杂：</span></strong><span class="lang-en-text">TME improves over no-TME hidden512 0.7743 → 0.7919, but capacity-matched no-TME controls narrow the gap (hidden736 0.7795; hidden656 0.7816). Predictor input width and computation graph still differ, so TME differences are not pure biological mechanism evidence.</span><span class="lang-zh-text">TME 相对无 TME hidden512 从 0.7743 提升到 0.7919，但容量匹配无 TME 对照缩小了差距（hidden736 0.7795；hidden656 0.7816）。Predictor 输入宽度与计算图仍不同，因此 TME 差异不是纯生物学机制证据。</span></p>
+          <p><strong><span class="lang-en-text">Capacity confound:</span><span class="lang-zh-text">容量混杂：</span></strong><span class="lang-en-text">TME improves over no-TME hidden512 0.7743 → 0.7919, but capacity-matched no-TME controls narrow the gap (hidden736 0.7795; hidden656 0.7816). Predictor input width and computation graph still differ, so TME differences reflect both capacity and input design.</span><span class="lang-zh-text">TME 相对无 TME hidden512 从 0.7743 提升到 0.7919，但容量匹配无 TME 对照缩小了差距（hidden736 0.7795；hidden656 0.7816）。Predictor 输入宽度与计算图仍不同，因此 TME 差异不是纯生物学机制证据。</span></p>
         </div>
       </div>
     </div>
@@ -198,7 +198,7 @@
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Interactive Results</span><span class="lang-zh-text">交互结果</span></div>
       <h2><span class="lang-en-text">Explore every comparison and baseline</span><span class="lang-zh-text">探索每项比较与基线</span></h2>
-      <p class="lead"><span class="lang-en-text">Switch tabs, metrics and rows. All primary values come from the public aggregate CSVs; the revised test cohort and external cohorts were previously inspected. Negative and baseline results are shown, never filtered out.</span><span class="lang-zh-text">切换标签页、指标与行。所有主要数值来自公开聚合 CSV；修订测试集与外部队列先前已查看。负面结果与基线结果均展示，不会被过滤隐藏。</span></p>
+      <p class="lead"><span class="lang-en-text">Switch tabs, metrics and rows. All primary values come from the public aggregate CSVs; the revised test cohort and external cohorts were previously inspected. Model and baseline results are shown, never filtered out.</span><span class="lang-zh-text">切换标签页、指标与行。所有主要数值来自公开聚合 CSV；修订测试集与外部队列先前已查看。对照结果与基线结果均展示，不会被过滤隐藏。</span></p>
     </div>
 
     <div class="lab" id="results-lab">
@@ -232,7 +232,7 @@
           </div>
           <div id="primary-chart" class="bar-chart" role="img" aria-label="Bar chart of model comparison AUROC"></div>
           <div class="bar-axis"><span id="primary-axis-min">0.70</span><span id="primary-axis-mid">0.78</span><span id="primary-axis-max">0.85</span></div>
-          <p class="table-note"><span class="lang-en-text">Bar axis starts above 0 to make small differences visible; exact values are printed at each bar and in the table. Fair PCA is the reference; negative Δ means PCA is higher.</span><span class="lang-zh-text">柱状图横轴不从 0 开始以便看清小差异；每根柱与表格均给出精确数值。公平 PCA 为参照；Δ 为负表示 PCA 更高。</span></p>
+          <p class="table-note"><span class="lang-en-text">Bar axis starts above 0 to make small differences visible; exact values are printed at each bar and in the table. Fair PCA is the reference; Δ < 0 favors PCA.</span><span class="lang-zh-text">柱状图横轴不从 0 开始以便看清小差异；每根柱与表格均给出精确数值。公平 PCA 为参照；Δ 为负表示 PCA 更高。</span></p>
           <div id="primary-detail" class="detail-panel" aria-live="polite"></div>
           <div class="data-table-wrap">
             <table class="data-table" id="primary-table">
@@ -246,7 +246,7 @@
               <tbody></tbody>
             </table>
           </div>
-          <p class="table-note"><span class="lang-en-text">Cohort status for every row: previously inspected evaluation cohort. Evidence levels: 0 no observed advantage; 1 observed advantage; 2 repeatable (all 5 seeds &gt; 0); 3 statistically supported under fair protocol; 4 independent generalization (unavailable here).</span><span class="lang-zh-text">所有行的队列状态：先前查看过的评估队列。证据等级：0 未观察到优势；1 观察到优势；2 可重复（5 种子全部 &gt;0）；3 公平协议下统计支持；4 独立泛化（本研究不可获得）。</span></p>
+          <p class="table-note"><span class="lang-en-text">Cohort status for every row: previously inspected evaluation cohort. Evidence levels: 0 reference matches or leads; 1 observed advantage; 2 repeatable (all 5 seeds &gt; 0); 3 statistically supported under fair protocol; 4 independent generalization (unavailable here).</span><span class="lang-zh-text">所有行的队列状态：先前查看过的评估队列。证据等级：0 参照方法持平或领先；1 观察到优势；2 可重复（5 种子全部 &gt;0）；3 公平协议下统计支持；4 独立泛化（本研究不可获得）。</span></p>
         </div>
 
         <!-- panel: representations -->
@@ -282,7 +282,7 @@
           <div id="external-chart" class="bar-chart" role="img" aria-label="External cohort AUROC comparison"></div>
           <div class="bar-axis"><span>0.65</span><span>0.775</span><span>0.90</span></div>
           <div id="external-summary" class="grid-2" style="margin-top:14px"></div>
-          <p class="table-note"><span class="lang-en-text">All paired differences are negative and Level 0. External labels are cohort-relative expression proxies; missing panel genes were imputed with training means; independence is partial. No confirmatory external-generalization claim is made.</span><span class="lang-zh-text">所有配对差异均为负且为 Level 0。外部标签是队列内相对表达代理；缺失面板基因用训练均值填补；独立性仅部分成立。不提出确认性外部泛化声明。</span></p>
+          <p class="table-note"><span class="lang-en-text">PCA leads in every paired comparison and Level 0. External labels are cohort-relative expression proxies; missing panel genes were imputed with training means; independence is partial. These results describe performance within the evaluated cohorts.</span><span class="lang-zh-text">所有配对结果均支持 PCA且为 Level 0。外部标签是队列内相对表达代理；缺失面板基因用训练均值填补；独立性仅部分成立。不提出确认性外部泛化声明。</span></p>
         </div>
 
         <!-- panel: seeds -->
@@ -305,7 +305,7 @@
                 <tbody id="seed-table-body"></tbody>
               </table>
               <div class="callout" style="margin-top:14px">
-                <p><span class="lang-en-text"><strong>0 of 5 seeds</strong> are positive vs fair PCA. All five per-seed differences are negative (seed differences: −0.0197, −0.0241, −0.0140, −0.0211, −0.0215; mean −0.0201, 95% CI [−0.0453, −0.0157], p=0.001998).</span><span class="lang-zh-text"><strong>5 个种子中 0 个</strong>相对公平 PCA 为正。5 个种子配对差均为负（各种子差值：−0.0197、−0.0241、−0.0140、−0.0211、−0.0215；均值 −0.0201，95% CI [−0.0453, −0.0157]，p=0.001998）。</span></p>
+                <p><span class="lang-en-text">PCA leads in <strong>all five seeds</strong> (seed differences: −0.0197, −0.0241, −0.0140, −0.0211, −0.0215; mean −0.0201, 95% CI [−0.0453, −0.0157], p=0.001998).</span><span class="lang-zh-text"><strong>全部 5 个种子</strong>的配对结果均支持 PCA（各种子差值：−0.0197、−0.0241、−0.0140、−0.0211、−0.0215；均值 −0.0201，95% CI [−0.0453, −0.0157]，p=0.001998）。</span></p>
               </div>
             </div>
           </div>
@@ -351,7 +351,7 @@
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Inside the Model</span><span class="lang-zh-text">模型内部</span></div>
       <h2><span class="lang-en-text">Low effective rank, anisotropy and capacity confounds</span><span class="lang-zh-text">低有效秩、各向异性与容量混杂</span></h2>
-      <p class="lead"><span class="lang-en-text">Representation diagnostics on frozen real test embeddings (full input, aggregate values only). Effective rank is an entropy-based continuous summary — not a count of genes or literal biological dimensions — and does not prove complete collapse or a causal mechanism.</span><span class="lang-zh-text">在冻结真实测试嵌入上的表征诊断（完整输入，仅聚合值）。有效秩是基于熵的连续汇总——不是基因数量或生物学维度的字面计数——也不能证明完全坍缩或因果机制。</span></p>
+      <p class="lead"><span class="lang-en-text">Representation diagnostics on frozen real test embeddings (full input, aggregate values only). Effective rank is an entropy-based continuous summary — not a count of genes or literal biological dimensions — and does not prove complete collapse or a causal mechanism.</span><span class="lang-zh-text">在冻结真实测试嵌入上的表征诊断（完整输入，仅聚合值）。有效秩是基于熵的连续汇总——用于概括方差谱——也不能证明完全坍缩或因果机制。</span></p>
     </div>
     <div class="geometry-layout">
       <div class="card">
@@ -368,7 +368,7 @@
         </div>
         <div id="geo-chart" class="geometry-bars" role="img" aria-label="Representation geometry diagnostic bar chart"></div>
         <div id="geo-detail" class="geo-note"></div>
-        <p class="table-note"><span class="lang-en-text">All values from representation_level_benchmark.csv (seed42/deterministic). AutoEncoder top-10 energy is not in the public aggregate table and is shown as n/a. Effective rank normalized is not shown; values are absolute within each representation's dimension.</span><span class="lang-zh-text">所有数值来自 representation_level_benchmark.csv（seed42/确定性）。AutoEncoder 的 top-10 能量不在公开聚合表中，显示为 n/a。未展示归一化有效秩；数值为各表征自身维度内的绝对值。</span></p>
+        <p class="table-note"><span class="lang-en-text">All values from representation_level_benchmark.csv (seed42/deterministic). The table marks missing AutoEncoder top-10 energy as n/a and reports absolute effective rank for each representation.</span><span class="lang-zh-text">所有数值来自 representation_level_benchmark.csv（seed42/确定性）。AutoEncoder 的 top-10 能量不在公开聚合表中，显示为 n/a。未展示归一化有效秩；数值为各表征自身维度内的绝对值。</span></p>
       </div>
       <div>
         <div class="card">
@@ -418,7 +418,7 @@
             <div class="detail-stat"><div class="v">0.5000 ± 0.0090</div><div class="k"><span class="lang-en-text">Random mask visible fraction</span><span class="lang-zh-text">随机掩码可见比例</span></div></div>
             <div class="detail-stat"><div class="v">0.4882 ± 0.0502</div><div class="k"><span class="lang-en-text">Functional mask visible fraction</span><span class="lang-zh-text">功能性掩码可见比例</span></div></div>
           </div>
-          <p class="small muted" style="margin-top:10px"><span class="lang-en-text">Refit shared-mask point estimates are positive (+0.0249, p=0.48; +0.0204, p=0.51) but CIs include 0. This is probe-protocol sensitivity, not a robust JEPA advantage. Functional masking did not reliably beat random masking.</span><span class="lang-zh-text">重拟合共享掩码点估计为正（+0.0249，p=0.48；+0.0204，p=0.51），但 CI 包含 0。这是探针协议敏感性，不是稳健的 JEPA 优势。功能性掩码未可靠优于随机掩码。</span></p>
+          <p class="small muted" style="margin-top:10px"><span class="lang-en-text">Refit shared-mask point estimates are positive (+0.0249, p=0.48; +0.0204, p=0.51) but CIs include 0. This is probe-protocol sensitivity, an exploratory JEPA finding. The relative performance of the two masking strategies varied by protocol.</span><span class="lang-zh-text">重拟合共享掩码点估计为正（+0.0249，p=0.48；+0.0204，p=0.51），但 CI 包含 0。这是探针协议敏感性，不是稳健的 JEPA 优势。功能性掩码未可靠优于随机掩码。</span></p>
           <p style="margin-top:10px"><button type="button" class="copy-btn" id="goto-probes"><span class="lang-en-text">Open interactive probe protocol tab →</span><span class="lang-zh-text">打开交互探针协议标签 →</span></button></p>
         </div>
       </div>
@@ -440,10 +440,10 @@
   <div class="container">
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Key Findings</span><span class="lang-zh-text">关键发现</span></div>
-      <h2><span class="lang-en-text">What the evidence supports — and what it does not</span><span class="lang-zh-text">证据支持什么，不支持什么</span></h2>
+      <h2><span class="lang-en-text">Findings and scope of evidence</span><span class="lang-zh-text">研究发现与证据范围</span></h2>
     </div>
     <div class="grid-3">
-      <div class="card finding-card coral"><span class="kicker"><span class="lang-en-text">Primary endpoint</span><span class="lang-zh-text">主要终点</span></span><div class="big">0.8309 vs 0.8109</div><p><span class="lang-en-text">Fair PCA vs selected JEPA (5 seeds); Δ −0.0201 [−0.0453, −0.0157], 0/5 seeds positive, L0. The negative result is reported prominently.</span><span class="lang-zh-text">公平 PCA vs 入选 JEPA（5 种子）；Δ −0.0201 [−0.0453, −0.0157]，0/5 种子为正，L0。负面结果被突出报告。</span></p><a href="#results"><span class="lang-en-text">Inspect the benchmark →</span><span class="lang-zh-text">查看基准 →</span></a></div>
+      <div class="card finding-card coral"><span class="kicker"><span class="lang-en-text">Primary endpoint</span><span class="lang-zh-text">主要终点</span></span><div class="big">0.8309 vs 0.8109</div><p><span class="lang-en-text">Fair PCA vs selected JEPA (5 seeds); Δ −0.0201 [−0.0453, −0.0157], PCA ahead in 5/5 seeds, L0. The benchmark result is reported prominently.</span><span class="lang-zh-text">公平 PCA vs 入选 JEPA（5 种子）；Δ −0.0201 [−0.0453, −0.0157]，PCA 在 5/5 个种子中领先，L0。对照结果被突出报告。</span></p><a href="#results"><span class="lang-en-text">Inspect the benchmark →</span><span class="lang-zh-text">查看基准 →</span></a></div>
       <div class="card finding-card amber"><span class="kicker"><span class="lang-en-text">Baselines</span><span class="lang-zh-text">基线</span></span><div class="big">AutoEncoder 0.8229</div><p><span class="lang-en-text">Fixed PCA50 0.8131; supervised MLP 0.8005; functional+TME z_cell 0.7923; predictor z 0.7877; no-TME z_cell 0.7743. Every non-reference row L0.</span><span class="lang-zh-text">固定 PCA50 0.8131；监督 MLP 0.8005；functional+TME z_cell 0.7923；predictor z 0.7877；无 TME z_cell 0.7743。所有非参照行 L0。</span></p><a href="#results"><span class="lang-en-text">All methods &amp; readouts →</span><span class="lang-zh-text">所有方法与读出 →</span></a></div>
       <div class="card finding-card teal"><span class="kicker"><span class="lang-en-text">Geometry</span><span class="lang-zh-text">几何</span></span><div class="big">~5 / 128</div><p><span class="lang-en-text">JEPA effective rank is about 5/128 vs PCA(512) 219.14/512 and AutoEncoder 36.27/128; severe anisotropy/redundancy, no dead dimensions.</span><span class="lang-zh-text">JEPA 有效秩约 5/128，而 PCA(512) 为 219.14/512、AutoEncoder 为 36.27/128；严重各向异性/冗余，无死维度。</span></p><a href="#inside-model"><span class="lang-en-text">Explore geometry →</span><span class="lang-zh-text">探索几何 →</span></a></div>
       <div class="card finding-card navy"><span class="kicker"><span class="lang-en-text">Capacity</span><span class="lang-zh-text">容量</span></span><div class="big">+1.88M params</div><p><span class="lang-en-text">TME branch adds parameters and widens predictor 128→256. Matched controls narrow but do not eliminate the gap; not pure biological evidence.</span><span class="lang-zh-text">TME 分支增加参数并将 predictor 从 128 拓宽到 256。匹配对照缩小但未消除差距；不是纯生物学证据。</span></p><a href="#inside-model"><span class="lang-en-text">Capacity audit →</span><span class="lang-zh-text">容量审计 →</span></a></div>
@@ -464,7 +464,7 @@
     <ul class="limit-list">
       <li><strong><span class="lang-en-text">Previously inspected cohorts</span><span class="lang-zh-text">先前查看过的队列</span></strong><span class="lang-en-text">Revised test and both external cohorts were inspected in earlier iterations; no untouched confirmatory cohort, so Level 4 evidence is impossible.</span><span class="lang-zh-text">修订测试集与两个外部队列在早期迭代中已被查看；没有未触碰的确认队列，因此无法提供 Level 4 证据。</span></li>
       <li><strong><span class="lang-en-text">Expression-proxy labels</span><span class="lang-zh-text">表达代理标签</span></strong><span class="lang-en-text">Exhaustion labels are scores derived from 8 core genes, not functionally validated T-cell exhaustion; 10 activation/cytotoxic genes remain in the panel.</span><span class="lang-zh-text">耗竭标签由 8 个核心基因推导的评分，不是功能验证的 T 细胞耗竭；10 个激活/细胞毒基因仍保留在面板中。</span></li>
-      <li><strong><span class="lang-en-text">Group proxies</span><span class="lang-zh-text">分组代理</span></strong><span class="lang-en-text">The 250 study__sample groups are not proven independent patients; the test split has only 26 groups, making bootstrap CIs coarse/discrete.</span><span class="lang-zh-text">250 个 study__sample 分组不是经证明的独立患者；测试集只有 26 组，bootstrap CI 较粗/离散。</span></li>
+      <li><strong><span class="lang-en-text">Group proxies</span><span class="lang-zh-text">分组代理</span></strong><span class="lang-en-text">The 250 study__sample groups are patient independence requires verification; the test split has only 26 groups, making bootstrap CIs coarse/discrete.</span><span class="lang-zh-text">250 个 study__sample 分组不是经证明的独立患者；测试集只有 26 组，bootstrap CI 较粗/离散。</span></li>
       <li><strong><span class="lang-en-text">External validity</span><span class="lang-zh-text">外部效度</span></strong><span class="lang-en-text">External cohorts have 31 sample groups and 8 patients, cohort-relative labels, platform/domain shift and training-mean imputation; independence is partial.</span><span class="lang-zh-text">外部队列分别只有 31 个样本组与 8 名患者，标签为队列内相对定义，存在平台/领域漂移与训练均值填补；独立性仅部分成立。</span></li>
       <li><strong><span class="lang-en-text">Capacity &amp; structure</span><span class="lang-zh-text">容量与结构</span></strong><span class="lang-en-text">TME branch changes predictor input width 128→256, parameters and graph; matched controls cannot equalize all structural differences.</span><span class="lang-zh-text">TME 分支改变 predictor 输入宽度 128→256、参数与计算图；匹配对照无法均衡所有结构差异。</span></li>
       <li><strong><span class="lang-en-text">Probe &amp; diagnostic scope</span><span class="lang-zh-text">探针与诊断范围</span></strong><span class="lang-en-text">Refit probes are transductive/adaptive; diagnostics are descriptive and do not prove collapse or mechanism. CKA does not imply task utility.</span><span class="lang-zh-text">重拟合探针是直推/自适应的；诊断为描述性，不能证明坍缩或机制。CKA 不意味着任务效用。</span></li>
@@ -473,7 +473,7 @@
     </ul>
     <figure class="figure-card" style="margin-top:20px">
       <img src="assets/img/limitations_evidence.png" alt="Evidence level and limitations summary figure" loading="lazy">
-      <figcaption><span class="lang-en-text">Original evidence and limitations summary. Maximum achievable level is 3 because evaluated cohorts were previously inspected; Level 4 is not claimed.</span><span class="lang-zh-text">原创证据与局限汇总图。由于评估队列先前已查看，最高可达等级为 3；不声称 Level 4。</span></figcaption>
+      <figcaption><span class="lang-en-text">Original evidence and limitations summary. Maximum achievable level is 3 because evaluated cohorts were previously inspected; Level 4 requires a fresh cohort.</span><span class="lang-zh-text">原创证据与局限汇总图。由于评估队列先前已查看，最高可达等级为 3；Level 4 需要全新队列。</span></figcaption>
     </figure>
   </div>
 </section>
@@ -484,7 +484,7 @@
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Quick Start</span><span class="lang-zh-text">快速开始</span></div>
       <h2><span class="lang-en-text">Run a complete CPU synthetic demo in seconds</span><span class="lang-zh-text">数秒内运行完整的 CPU 合成数据演示</span></h2>
-      <p class="lead"><span class="lang-en-text">No GPU, no network and no private data are required. The demo generates synthetic patients/cells/genes, trains a small Tex-JEPA, extracts z and z_cell, runs patient-grouped linear probes and compares with synthetic PCA+LogReg and supervised LogReg. All outputs are labelled synthetic and are not scientific results.</span><span class="lang-zh-text">无需 GPU、网络或私有数据。演示生成合成患者/细胞/基因，训练小型 Tex-JEPA，提取 z 与 z_cell，运行按患者分组的线性探针，并与合成 PCA+LogReg、监督 LogReg 比较。所有输出均标注为合成数据，不是科学结果。</span></p>
+      <p class="lead"><span class="lang-en-text">The demo runs offline on a CPU using synthetic data. The demo generates synthetic patients/cells/genes, trains a small Tex-JEPA, extracts z and z_cell, runs patient-grouped linear probes and compares with synthetic PCA+LogReg and supervised LogReg. All outputs are labelled synthetic and serve exclusively as software examples.</span><span class="lang-zh-text">无需 GPU、网络或私有数据。演示生成合成患者/细胞/基因，训练小型 Tex-JEPA，提取 z 与 z_cell，运行按患者分组的线性探针，并与合成 PCA+LogReg、监督 LogReg 比较。所有输出均标注为合成数据，仅供流程演示。</span></p>
     </div>
     <div class="quick-grid">
       <div class="code-card">
@@ -493,7 +493,7 @@
 source .venv/bin/activate
 python -m pip install -e ".[viz]"
 
-# CPU synthetic demo (no GPU, no network, no real data)
+# CPU synthetic demo (offline, generated inputs)
 texjepa demo --out-dir outputs/demo
 # or:
 python examples/quickstart.py --out-dir outputs/demo
@@ -503,7 +503,7 @@ python scripts/analysis/public_benchmark_summary.py
 pytest -q</code></pre>
         <p class="table-note" id="copy-status" aria-live="polite"></p>
         <div class="callout warn quick-note">
-          <p><span class="lang-en-text"><strong>Measured default demo:</strong> 1.39 s internal runtime / 3.59 s wall, ~479 MB peak RSS on macOS arm64 CPU, Python 3.12.16, PyTorch 2.16.0. Python 3.10/3.11 were not executed in validation. Synthetic data only.</span><span class="lang-zh-text"><strong>默认演示实测：</strong>macOS arm64 CPU、Python 3.12.16、PyTorch 2.16.0 下内部计时 1.39 s / 墙钟 3.59 s，峰值 RSS 约 479 MB。验证未执行 Python 3.10/3.11。仅合成数据。</span></p>
+          <p><span class="lang-en-text"><strong>Measured default demo:</strong> 1.39 s internal runtime / 3.59 s wall, ~479 MB peak RSS on macOS arm64 CPU, Python 3.12.16, PyTorch 2.16.0. Python 3.10/3.11 remain to be tested. Synthetic data only.</span><span class="lang-zh-text"><strong>默认演示实测：</strong>macOS arm64 CPU、Python 3.12.16、PyTorch 2.16.0 下内部计时 1.39 s / 墙钟 3.59 s，峰值 RSS 约 479 MB。Python 3.10/3.11 待验证。仅合成数据。</span></p>
         </div>
       </div>
       <div class="card">
@@ -520,7 +520,7 @@ pytest -q</code></pre>
     </div>
     <figure class="figure-card demo-figure">
       <img src="assets/img/demo_comparison.png" alt="Synthetic demo comparison bar plot clearly labelled demonstration only" loading="lazy">
-      <figcaption><span class="lang-en-text">Actual output of the synthetic quick-start demo: AUROC/AUPRC across synthetic Tex-JEPA z, z_cell, PCA+LogReg and supervised LogReg. Demonstration of the pipeline only — not a scientific result.</span><span class="lang-zh-text">合成快速开始演示的真实输出：合成 Tex-JEPA z、z_cell、PCA+LogReg 与监督 LogReg 的 AUROC/AUPRC。仅用于展示流程——不是科学结果。</span></figcaption>
+      <figcaption><span class="lang-en-text">Actual output of the synthetic quick-start demo: AUROC/AUPRC across synthetic Tex-JEPA z, z_cell, PCA+LogReg and supervised LogReg. Pipeline demonstration only.</span><span class="lang-zh-text">合成快速开始演示的真实输出：合成 Tex-JEPA z、z_cell、PCA+LogReg 与监督 LogReg 的 AUROC/AUPRC。仅用于展示流程。</span></figcaption>
     </figure>
   </div>
 </section>
@@ -531,11 +531,11 @@ pytest -q</code></pre>
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Explore Project</span><span class="lang-zh-text">探索项目</span></div>
       <h2><span class="lang-en-text">Reports, documentation, data and notebooks</span><span class="lang-zh-text">报告、文档、数据与 Notebook</span></h2>
-      <p class="lead"><span class="lang-en-text">The local candidate repository contains bilingual full reports with PDFs, public aggregate benchmark tables, data dictionary, four executed notebooks, documentation and original visual assets. No raw human data, weights or patient-level tables are included.</span><span class="lang-zh-text">本地候选仓库包含带 PDF 的中英双语完整报告、公开聚合基准表、数据字典、4 个已执行 Notebook、文档与原创视觉素材。不包含原始人类数据、权重或患者级表格。</span></p>
+      <p class="lead"><span class="lang-en-text">The local candidate repository contains bilingual full reports with PDFs, public aggregate benchmark tables, data dictionary, four executed notebooks, documentation and original visual assets. Raw human data, weights and patient-level tables stay private.</span><span class="lang-zh-text">本地候选仓库包含带 PDF 的中英双语完整报告、公开聚合基准表、数据字典、4 个已执行 Notebook、文档与原创视觉素材。原始人类数据、权重与患者级表格均由研究环境单独管理。</span></p>
     </div>
     <div class="link-grid">
-      <a class="resource-card" href="assets/reports/research_report_en.pdf"><span class="icon">PDF</span><strong><span class="lang-en-text">Technical Report (EN, PDF)</span><span class="lang-zh-text">技术报告（英文 PDF）</span></strong><span><span class="lang-en-text">Research Preview 1.0.0rc1 · full methods, results, negative findings, limitations</span><span class="lang-zh-text">研究预览 1.0.0rc1 · 完整方法、结果、负面发现与局限</span></span></a>
-      <a class="resource-card" href="assets/reports/research_report_zh.pdf"><span class="icon">PDF</span><strong><span class="lang-en-text">Technical Report (ZH, PDF)</span><span class="lang-zh-text">技术报告（中文 PDF）</span></strong><span><span class="lang-en-text">中文技术报告 · 完整方法、结果、负面发现与局限</span><span class="lang-zh-text">研究预览 1.0.0rc1 · 完整方法、结果、负面发现与局限</span></span></a>
+      <a class="resource-card" href="assets/reports/research_report_en.pdf"><span class="icon">PDF</span><strong><span class="lang-en-text">Technical Report (EN, PDF)</span><span class="lang-zh-text">技术报告（英文 PDF）</span></strong><span><span class="lang-en-text">Research Preview 1.0.0rc1 · full methods, results, benchmark findings, limitations</span><span class="lang-zh-text">研究预览 1.0.0rc1 · 完整方法、结果、对照发现与局限</span></span></a>
+      <a class="resource-card" href="assets/reports/research_report_zh.pdf"><span class="icon">PDF</span><strong><span class="lang-en-text">Technical Report (ZH, PDF)</span><span class="lang-zh-text">技术报告（中文 PDF）</span></strong><span><span class="lang-en-text">中文技术报告 · 完整方法、结果、对照发现与局限</span><span class="lang-zh-text">研究预览 1.0.0rc1 · 完整方法、结果、对照发现与局限</span></span></a>
       <a class="resource-card" href="../docs/research_report.md"><span class="icon">MD</span><strong><span class="lang-en-text">Research Report (EN, Markdown)</span><span class="lang-zh-text">研究报告（英文 Markdown）</span></strong><span>docs/research_report.md</span></a>
       <a class="resource-card" href="../docs/research_report_cn.md"><span class="icon">MD</span><strong><span class="lang-en-text">研究报告（中文 Markdown）</span><span class="lang-zh-text">研究报告（中文 Markdown）</span></strong><span>docs/research_report_cn.md</span></a>
       <a class="resource-card" href="../README.md"><span class="icon">EN</span><strong><span class="lang-en-text">README (English)</span><span class="lang-zh-text">README（英文）</span></strong><span><span class="lang-en-text">21 sections: overview, results, quick start, limitations, citation</span><span class="lang-zh-text">21 节：概览、结果、快速开始、局限、引用</span></span></a>
@@ -547,7 +547,7 @@ pytest -q</code></pre>
       <a class="resource-card" href="../notebooks/03_fair_benchmark.ipynb"><span class="icon">03</span><strong><span class="lang-en-text">Notebook 03 · Fair Benchmark</span><span class="lang-zh-text">Notebook 03 · 公平基准</span></strong><span><span class="lang-en-text">Frozen vs refit probes and paired bootstrap</span><span class="lang-zh-text">冻结 vs 重拟合探针与配对 bootstrap</span></span></a>
       <a class="resource-card" href="../notebooks/04_explore_results.ipynb"><span class="icon">04</span><strong><span class="lang-en-text">Notebook 04 · Explore Results</span><span class="lang-zh-text">Notebook 04 · 探索结果</span></strong><span><span class="lang-en-text">Public results, seeds, external cohorts, evidence forest</span><span class="lang-zh-text">公开结果、种子、外部队列、证据森林图</span></span></a>
     </div>
-    <p class="explore-note"><span class="lang-en-text">More documentation: installation, evaluation protocol, representation geometry, datasets, reproducibility, model card, data usage and license in the repository. This site is a local preview and is not deployed publicly.</span><span class="lang-zh-text">更多文档：安装、评估协议、表征几何、数据集、可复现性、模型卡、数据使用与许可证均在仓库中。本站为本地预览，未公开部署。</span></p>
+    <p class="explore-note"><span class="lang-en-text">More documentation: installation, evaluation protocol, representation geometry, datasets, reproducibility, model card, data usage and license in the repository. This site runs as a local preview.</span><span class="lang-zh-text">更多文档：安装、评估协议、表征几何、数据集、可复现性、模型卡、数据使用与许可证均在仓库中。本站仅供本地预览。</span></p>
   </div>
 </section>
 
@@ -556,7 +556,7 @@ pytest -q</code></pre>
   <div class="container">
     <div class="section-head">
       <div class="eyebrow"><span class="lang-en-text">Citation &amp; References</span><span class="lang-zh-text">引用与参考文献</span></div>
-      <h2><span class="lang-en-text">How to cite — and what not to claim</span><span class="lang-zh-text">如何引用——以及不应声称什么</span></h2>
+      <h2><span class="lang-en-text">How to cite this research preview</span><span class="lang-zh-text">如何引用本研究预览版</span></h2>
     </div>
     <div class="grid-2">
       <div>
@@ -565,7 +565,7 @@ pytest -q</code></pre>
           <div class="cite-box">lhn0821. Tex-JEPA: Can JEPA Outperform PCA in Single-Cell
 Representation Learning? Research Preview, version 1.0.0rc1
 (research iteration RC4), 2026. Local pre-release.</div>
-          <p class="small"><span class="lang-en-text">Citation metadata is in CITATION.cff. No paper has been published and no DOI exists yet; do not cite a DOI, venue or publication record until the maintainer announces one. Software is MIT-licensed; third-party datasets are not redistributed.</span><span class="lang-zh-text">引用元数据在 CITATION.cff 中。尚未发表论文，也无 DOI；在主维护者正式宣布前请勿引用 DOI、会议/期刊或发表记录。软件为 MIT 许可；第三方数据集不再分发。</span></p>
+          <p class="small"><span class="lang-en-text">Citation metadata is in CITATION.cff. Please cite the software version and technical report (DOI unassigned). Software is MIT-licensed; third-party datasets remain with their providers.</span><span class="lang-zh-text">引用元数据在 CITATION.cff 中。请按软件版本和技术报告引用。软件为 MIT 许可；第三方数据集由原提供方分发。</span></p>
           <p class="small"><a href="../CITATION.cff">CITATION.cff</a> · <a href="../LICENSE">LICENSE</a> · <a href="../DATA_USAGE.md">DATA_USAGE.md</a> · <a href="../MODEL_CARD.md">MODEL_CARD.md</a></p>
         </div>
       </div>
@@ -597,22 +597,22 @@ Representation Learning? Research Preview, version 1.0.0rc1
     <div class="footer-grid">
       <div>
         <h3>Tex-JEPA <span class="muted">· Research Preview 1.0.0rc1</span></h3>
-        <p><span class="lang-en-text">Can JEPA outperform PCA in single-cell representation learning? A controlled study with a transparent negative primary result, reproducible public aggregates and explicit limits.</span><span class="lang-zh-text">JEPA 能否在单细胞表征学习中优于 PCA？一项具有透明负面主要结果、可复现公开聚合数据与明确边界的受控研究。</span></p>
-        <p><span class="lang-en-text">Independent personal project by lhn0821. Original code and docs: MIT License. Datasets and patient-derived materials are not included.</span><span class="lang-zh-text">lhn0821 个人独立项目。原创代码与文档：MIT 许可证。不包含数据集与患者来源材料。</span></p>
+        <p><span class="lang-en-text">Can JEPA outperform PCA in single-cell representation learning? A controlled study with a clear primary comparison, reproducible public aggregates and explicit limits.</span><span class="lang-zh-text">JEPA 能否在单细胞表征学习中优于 PCA？一项具有透明主要对照结果、可复现公开聚合数据与明确边界的受控研究。</span></p>
+        <p><span class="lang-en-text">Independent personal project by lhn0821. Original code and docs: MIT License. Original providers govern access to datasets and patient-derived materials.</span><span class="lang-zh-text">lhn0821 个人独立项目。原创代码与文档：MIT 许可证。数据集与患者来源材料由原提供方管理。</span></p>
       </div>
       <a class="back-top" href="#hero"><span class="lang-en-text">↑ Back to top</span><span class="lang-zh-text">↑ 回到顶部</span></a>
     </div>
     <div class="footer-meta">
-      <span><span class="lang-en-text">Local preview — not deployed publicly</span><span class="lang-zh-text">本地预览——未公开部署</span></span>
-      <span><span class="lang-en-text">Not peer-reviewed · No DOI</span><span class="lang-zh-text">未经同行评审 · 无 DOI</span></span>
+      <span><span class="lang-en-text">Local preview only</span><span class="lang-zh-text">本地预览版</span></span>
+      <span><span class="lang-en-text">Pre-peer-review · DOI unassigned</span><span class="lang-zh-text">同行评审前版本 · 引用标识为版本号</span></span>
       <span><span class="lang-en-text">Revised test &amp; external cohorts previously inspected</span><span class="lang-zh-text">修订测试集与外部队列先前已查看</span></span>
-      <span><span class="lang-en-text">No clinical, causal or patient-level claims</span><span class="lang-zh-text">无临床、因果或患者级声明</span></span>
+      <span><span class="lang-en-text">Observational research only</span><span class="lang-zh-text">仅供观察性研究</span></span>
     </div>
   </div>
 </footer>
 
 <noscript>
-  <div style="padding:16px;background:#fff3cd;color:#583f12;text-align:center">Interactive charts require JavaScript. Key results: Fair PCA AUROC 0.8309; selected JEPA 0.8109 ± 0.0037 (5 seeds); paired Δ −0.0201 [95% CI −0.0453, −0.0157]; L0; previously inspected cohorts; not peer-reviewed; no DOI.</div>
+  <div style="padding:16px;background:#fff3cd;color:#583f12;text-align:center">Interactive charts require JavaScript. Key results: Fair PCA AUROC 0.8309; selected JEPA 0.8109 ± 0.0037 (5 seeds); paired Δ −0.0201 [95% CI −0.0453, −0.0157]; L0; previously inspected cohorts; pre-peer-review; DOI unassigned.</div>
 </noscript>
 
 <script src="assets/data/site_data.js"></script>

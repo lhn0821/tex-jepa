@@ -21,7 +21,7 @@ All visual assets in this repository are original, generated locally with Matplo
 |---|---|---|
 | `assets/architecture/architecture.png`, `.svg` | Tex-JEPA cell encoder, TME encoder, EMA target and predictor diagram | `scripts/visualization/generate_assets.py` |
 | `assets/figures/graphical_abstract.png`, `.svg` | Study design and headline result summary | `scripts/visualization/generate_assets.py` from `model_comparison.csv` / study metadata |
-| `assets/figures/research_timeline.png`, `.svg` | Six-stage research journey from initial hypothesis to fair negative benchmark | `scripts/visualization/generate_assets.py` |
+| `assets/figures/research_timeline.png`, `.svg` | Six-stage research journey from initial hypothesis to controlled benchmark | `scripts/visualization/generate_assets.py` |
 | `assets/figures/benchmark_main.png`, `.svg` | Primary benchmark AUROC and paired-difference CI summary | `scripts/visualization/generate_assets.py` from `model_comparison.csv` / `paired_comparisons.csv` |
 | `assets/figures/representation_geometry.png`, `.svg` | Effective rank, spectral energy, anisotropy and redundancy | `scripts/visualization/generate_assets.py` from `representation_level_benchmark.csv` / `representation_metrics.csv` |
 | `assets/figures/frozen_vs_refit.png`, `.svg` | TME perturbation under frozen train-fit vs within-cohort refit probes | `scripts/visualization/generate_assets.py` from `probe_protocol_comparison.csv` |

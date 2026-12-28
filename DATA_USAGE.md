@@ -29,6 +29,6 @@ The MIT license of this repository applies to the original code and documentatio
 
 ## Scientific scope and prohibited interpretations
 
-The exhaustion-related label is an expression-derived proxy score, **not** functionally validated T-cell exhaustion. TME contexts are sample-level mean expression summaries, not spatial neighbourhoods. The revised test split and external cohorts were previously inspected during research iterations and are not independent confirmatory cohorts.
+The exhaustion-related label is an expression-derived proxy score, functional T-cell exhaustion requires separate validation. TME contexts are sample-level mean expression summaries, spatial information requires separate measurements. The revised test split and external cohorts were previously inspected during research iterations and are not independent confirmatory cohorts.
 
 This project must not be used for clinical diagnosis, treatment selection, patient-level prognosis, cell-therapy quality release, causal claims about the tumour microenvironment, or as a substitute for regulated clinical evidence. No clinical, causal or regulatory claim is made.

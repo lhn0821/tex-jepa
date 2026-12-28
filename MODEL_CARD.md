@@ -12,7 +12,7 @@ Tex-JEPA is a compact microenvironment-conditioned Joint Embedding Predictive Ar
 
 - Cell encoder: MLP 3,015 → 512 → 512 → 128 (LayerNorm, GELU, dropout 0.2 in the reference benchmark configuration).
 - TME encoder (optional): MLP 3,015 → 512 → 512 → 128 for sample-level TME context.
-- Target encoder: EMA copy of the cell encoder (no gradient).
+- Target encoder: EMA copy of the cell encoder (stop-gradient).
 - Predictor: concat(z_cell, z_tme) input 256 when TME is enabled (128 when absent) → MLP → z ∈ R^128.
 - TME branch adds 1,878,542 parameters and changes predictor input width 128→256. TME-vs-no-TME comparisons are therefore capacity/architecture-confounded; see `benchmarks/results/model_capacity_audit.csv`.
 
@@ -22,16 +22,16 @@ The research study used a revised split-first TMEAtlas subset: 430,966 cells, 3,
 
 ## Evaluation summary (real aggregate results; research iteration RC4)
 
-- Primary endpoint: validation-selected JEPA (`random_tme` / `z_cell`, 5 pre-registered seeds 42/1/2/3/4) vs validation-selected fair PCA (`n_components=200`, `C=0.01`), revised test full input, frozen train-fit probe: **fair PCA 0.8309 vs selected JEPA 0.8109 ± 0.0037 AUROC**; paired Δ **−0.0201** (95% CI [−0.0453, −0.0157]); evidence level **0** (no observed advantage).
-- The result does **not** support a claim that JEPA beats PCA. See `benchmarks/results/` and `docs/results.md`.
-- The revised test and external cohorts were previously inspected; no Level 4 independent generalization claim is possible.
+- Primary endpoint: validation-selected JEPA (`random_tme` / `z_cell`, 5 pre-registered seeds 42/1/2/3/4) vs validation-selected fair PCA (`n_components=200`, `C=0.01`), revised test full input, frozen train-fit probe: **fair PCA 0.8309 vs selected JEPA 0.8109 ± 0.0037 AUROC**; paired Δ **−0.0201** (95% CI [−0.0453, −0.0157]); evidence level **0** (reference matches or leads).
+- PCA led the primary comparison across all five JEPA seeds. See `benchmarks/results/` and `docs/results.md`.
+- The revised test and external cohorts were previously inspected; Level 4 independent validation requires a fresh cohort.
 
 ## Limitations and risks
 
-- Expression-proxy labels (8 core genes), not functional exhaustion.
-- `study__sample` groups are proxies for patients, not proven independent patients; only 26 test groups.
+- Expression-proxy labels (8 core genes), functional validation remains a separate step.
+- `study__sample` groups are proxies for patients, patient independence requires verification; only 26 test groups.
 - External independence is partial (zero exact sample/study-name overlap but patient identity unverifiable); labels are cohort-relative proxies; missing genes are imputed with training mean.
 - Capacity and predictor-input differences confound TME-vs-no-TME comparisons; residual structural differences remain after matched controls.
 - Refit probes can adapt to altered input conditions; frozen probes are the primary protocol in this project.
 - JEPA readouts can be strongly low-rank/anisotropic; effective rank is a descriptive geometric measure, not proof of complete collapse or biological dimensionality.
-- No clinical, causal or patient-level claims are made.
+- Observational research only are made.

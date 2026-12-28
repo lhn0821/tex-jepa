@@ -78,7 +78,7 @@ def test_site_is_bilingual_and_contains_required_facts():
             assert needle in data, f"missing data value {needle} in site_data.js"
     for needle in ("430,966", "4", "250", "5", "GSE115978", "GSE253352", "0.8309", "0.8109",
                    "−0.0201", "−0.0453", "−0.0157", "L0", "Level 4", "previously inspected",
-                   "Not peer-reviewed", "No DOI", "Local preview", "未经同行评审", "无 DOI",
+                   "Pre-peer-review", "DOI unassigned", "Local preview", "同行评审前版本", "引用标识为版本号",
                    "本地预览", "先前查看", "lhn0821", "MIT", "1.39", "3.59", "479",
                    "0.707", "0.783", "219.14", "1,878,542", "6,884,010", "4,939,676", "2.34", "599.8"):
         assert needle in html, f"required fact {needle!r} missing from index.html"

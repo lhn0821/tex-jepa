@@ -19,7 +19,7 @@ Thank you for considering a contribution to Tex-JEPA. This is a research-preview
 4. Do not add raw human data, patient-level records, model weights, credentials or private logs.
 5. Do not claim clinical, causal or regulatory utility.
 6. Include tests and documentation for code changes; run `pytest` and `ruff check`.
-7. Report negative or uncertain results transparently.
+7. Report all outcomes and their uncertainty transparently.
 
 ## Local development
 

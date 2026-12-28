@@ -65,7 +65,8 @@ def test_readmes_are_consistent_on_key_facts_and_disclaimers():
     for text in (en, zh):
         assert "README_CN.md" in text or "README.md" in text
         assert "research_report" in text
-        assert "not" in text.lower() or "不" in text
+    assert "observational research only" in en and "expression-proxy scores" in en
+    assert "仅供观察性研究" in zh and "表达代理评分" in zh
 
 
 def test_docs_pages_exist_and_have_local_clean_links():

@@ -22,7 +22,7 @@ A subsequent independent audit found methodological risks that could distort com
 - Statistical independence and multi-seed replication were insufficient.
 - Feature-exclusion provenance had a logging inconsistency.
 
-These are documented risks and partial evidence; we do **not** claim all of them were proven to cause the performance gap.
+These are documented risks and partial evidence; their causal contribution to the performance gap remains an open question.
 
 ## Chapter 4 — Rebuilding the experiment
 
@@ -41,5 +41,5 @@ With validation-only selection for both PCA and JEPA, the primary revised-test f
 - Strong traditional baselines matter; fair evaluation must give them the same selection budget.
 - Input fairness, capacity accounting and probe-protocol separation can change conclusions.
 - Low-rank/anisotropic geometry and objective–validation mismatch help explain the JEPA gap.
-- Reporting negative results and reproducible evidence boundaries is a scientific contribution.
+- Reporting benchmark results and reproducible evidence boundaries is a scientific contribution.
 - Open questions remain: better self-supervised objectives/geometries, independent confirmatory cohorts, causal mechanisms and rigorous evaluation standards.

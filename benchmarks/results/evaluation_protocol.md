@@ -19,4 +19,4 @@
 - Cells are never treated as independent samples; groups are the resampling unit.
 - Pre-registered primary contrast: selected JEPA − validation-selected fair PCA on full input, frozen train-fit probe, mean over seeds 42/1/2/3/4.
 - Secondary family: Holm step-down; exploratory family: Benjamini-Hochberg FDR. Non-significance is not equivalence.
-- Evidence levels: 0 = no observed advantage; 1 = observed; 2 = repeatable (positive across all 5 pre-registered seeds); 3 = statistically supported (fair protocol + CI + multiplicity); 4 = independent generalization (requires independent confirmatory data; **unavailable** here because cohorts were previously inspected).
+- Evidence levels: 0 = reference matches or leads; 1 = observed; 2 = repeatable (positive across all 5 pre-registered seeds); 3 = statistically supported (fair protocol + CI + multiplicity); 4 = independent generalization (requires independent confirmatory data; **unavailable** here because cohorts were previously inspected).

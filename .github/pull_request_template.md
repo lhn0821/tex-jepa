@@ -8,7 +8,7 @@ What does this change do and why?
 - [ ] `ruff check .` passes.
 - [ ] `python scripts/analysis/public_benchmark_summary.py` runs.
 - [ ] `python examples/quickstart.py --out-dir outputs/demo` runs (CPU synthetic demo only).
-- [ ] If notebooks changed, they were executed cleanly and outputs contain no private paths.
+- [ ] If notebooks changed, they were executed cleanly and all output paths were verified to exclude private locations.
 
 ## Scientific integrity and privacy checklist
 

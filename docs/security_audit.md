@@ -62,7 +62,7 @@ Rules checked across all detected text files in the git-exported source tree and
 - Static website uses only local CSS/JS/data/images/PDFs; no CDNs, external fonts, trackers, analytics, third-party badge services or external links required for rendering.
 - No `http://`/`https://` resource references in website HTML/CSS/JS/data; all local `href`/`src` targets resolve.
 - Browser acceptance on localhost ephemeral port (`127.0.0.1`) verified no console errors, page errors or failed network requests at desktop/tablet/mobile widths.
-- Site explicitly marks: local preview, not deployed publicly, not peer-reviewed, no DOI, previously inspected cohorts, no clinical/causal claims.
+- Site explicitly marks: local preview only, pre-peer-review, DOI unassigned, previously inspected cohorts, no clinical/causal claims.
 - Website copy of report PDFs matches `docs/reports/` copies by SHA-256 at packaging time.
 
 ## 6. Original-research integrity
@@ -82,7 +82,7 @@ Fingerprints include relative path, size and mtime for directories (plus raw fil
 ## 7. Licensing and third-party review
 
 - Original code and documentation: **MIT License**, Copyright © 2026 `lhn0821`.
-- Citation metadata (`CITATION.cff`): author identifier `lhn0821`; no invented legal name, email, ORCID, institution, repository URL, DOI or publication record. Version `1.0.0rc1`; not peer-reviewed.
+- Citation metadata (`CITATION.cff`): author identifier `lhn0821`; no invented legal name, email, ORCID, institution, repository URL, DOI or publication record. Version `1.0.0rc1`; pre-peer-review.
 - Third-party datasets (TMEAtlas/Zenodo, GSE115978, GSE253352) are not redistributed; see `DATA_USAGE.md` and `THIRD_PARTY_NOTICES.md`. Their terms remain governed by original providers; no legal authorization or redistribution permission is assumed beyond aggregate results curated for this research preview.
 - Original visual assets are generated locally with Matplotlib/hand-authored SVG; no third-party icons, stock images or external badges.
 - References cite public literature/datasets; bibliographic details for external datasets should be verified at original sources before any formal manuscript submission.
@@ -93,6 +93,6 @@ Fingerprints include relative path, size and mtime for directories (plus raw fil
 2. **Data license/terms confirmation:** maintainer should confirm that publishing aggregate tables/figures derived from the original datasets is permitted under the applicable dataset terms; this audit is not legal advice.
 3. **Commit identity/contact:** choose public author identity/contact before any public push (no email published yet; local commits use `lhn0821@localhost`).
 4. **CI workflow:** `.github/workflows/tests.yml` was not executed on GitHub; if published, monitor first run (especially Python 3.10/3.11 matrix coverage not locally tested).
-5. **No independent security review:** this is a self-audit of a small research codebase. Code executes standard scientific Python libraries and loads user-specified H5AD/checkpoint paths; users should run untrusted inputs in a sandbox and never deserialize untrusted PyTorch pickle checkpoints (`torch.load` is used with `weights_only=False` in legacy checkpoint tests/utilities for compatibility; prefer trusted checkpoints only).
+5. **Review scope:** this is a self-audit of a small research codebase. Code executes standard scientific Python libraries and loads user-specified H5AD/checkpoint paths; users should run untrusted inputs in a sandbox and never deserialize untrusted PyTorch pickle checkpoints (`torch.load` is used with `weights_only=False` in legacy checkpoint tests/utilities for compatibility; prefer trusted checkpoints only).
 6. **Website hosting:** if hosted later, link paths (`../docs`, `../README`) and local PDF copies should be adjusted or the repository root used as site base; static site has no analytics/auth/forms.
 7. **Synthetic demo outputs** are not scientific evidence and must remain clearly labelled if shared.

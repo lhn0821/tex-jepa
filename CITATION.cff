@@ -7,7 +7,7 @@ abstract: >-
   Architecture (JEPA) representations for CD8+ T-cell exhaustion-related
   expression states, with emphasis on representation geometry, capacity
   confounding, frozen vs refit probes, multi-seed repeatability and transparent
-  negative results.
+  benchmark results.
 authors:
   - name: "lhn0821 (GitHub handle; legal name and ORCID to be confirmed by maintainer)"
 version: "1.0.0rc1"

@@ -19,6 +19,6 @@ Selected JEPA (`random_tme`, `z_cell`) minus validation-selected fair PCA (`n_co
 
 - Never use evaluation/test labels to select checkpoints, readouts, features, masks or `C`.
 - Keep the frozen and refit protocols separate; do not report a refit result as a frozen-probe result.
-- Report all pre-registered seeds; do not drop failed or negative runs.
+- Report all pre-registered seeds; include the status and outcome of every run.
 - Treat cells as clustered within patient/sample groups; use group-level resampling.
 - Do not compare numbers across protocols (legacy vs revised vs synthetic) as if they were a single ranking.

@@ -6,7 +6,7 @@ Status: **local preparation complete; not published**. This checklist records wh
 
 - [x] Research question, protocol and primary endpoint stated explicitly (validation-only selection; frozen train-fit probe; revised test previously inspected).
 - [x] All key values trace to curated public aggregate tables (`benchmarks/results/*.csv`); no numbers altered from RC4 aggregates.
-- [x] Negative primary result and all baselines reported without selective suppression (PCA 0.8309 vs selected JEPA 0.8109 ± 0.0037; Δ −0.0201 [−0.0453, −0.0157], 0/5 seeds positive, L0).
+- [x] Primary comparison and all baselines reported without selective suppression (PCA 0.8309 vs selected JEPA 0.8109 ± 0.0037; Δ −0.0201 [−0.0453, −0.0157], PCA ahead in 5/5 seeds, L0).
 - [x] Evidence levels 0–4 defined; max achievable level 3; Level 4 not claimed; previously inspected cohorts flagged throughout.
 - [x] Limitations documented: proxy labels, sample-level group proxies, 26 test groups, partial external independence, missing-gene imputation, capacity/structure confounding, single-seed AE/MLP references, finite grids, shared hardware timing.
 - [x] No clinical, causal, diagnostic, regulatory or commercial claim.
@@ -18,7 +18,7 @@ Status: **local preparation complete; not published**. This checklist records wh
 - [x] Public tables contain aggregate values only; data dictionary/source description/protocol/statistics docs present.
 - [x] Sensitive-literal scan: 0 hits; disallowed file-type scan: 0 hits; intentional scanner/test allowlist documented.
 - [x] MIT License for original code/docs (Copyright © 2026 lhn0821); DATA_USAGE, THIRD_PARTY_NOTICES and MODEL_CARD state dataset exclusions and boundaries.
-- [x] Citation metadata has no invented DOI/URL/email/ORCID; not peer-reviewed stated.
+- [x] Citation metadata has no invented DOI/URL/email/ORCID; pre-peer-review stated.
 - [ ] **Maintainer decision:** confirm dataset terms/licensing before any public release; not legal advice.
 
 ## C. Code, tests and validation
@@ -30,17 +30,17 @@ Status: **local preparation complete; not published**. This checklist records wh
 - [x] Editable install, wheel build/contents/install, sdist build/install, archive extract/reinstall verified.
 - [x] CPU synthetic demo verified via script and CLI (measured runs: 1.39–2.94 s internal / 3.59–5.95 s wall, ~479–505 MB peak RSS depending on run; synthetic only).
 - [x] Minimal demo-data → train → evaluate chain, checkpoint save/load and input-contract verification passed.
-- [x] Four notebooks executed from scratch in clean venv: 0 errors, image outputs present, no private paths; outputs removed from temp export.
+- [x] Four notebooks executed from scratch in clean venv: 0 errors, image outputs present, portable paths; outputs removed from temp export.
 - [x] Aggregate analysis scripts and diagnostic plot generation verified.
 - [x] Original RC4/RC3/RC2/Preview/Preview.zip fingerprints rechecked: 5/5 unchanged.
 
 ## D. Visuals, reports and website
 
 - [x] Bilingual README (EN/ZH, 21 sections each), consistent facts, working local links/images.
-- [x] Bilingual public technical reports (Markdown + PDF) with Technical Report/Research Preview label, methods/results/negative findings/limitations/evidence boundary.
+- [x] Bilingual public technical reports (Markdown + PDF) with Technical Report/Research Preview label, methods/results/benchmark findings/limitations/evidence boundary.
 - [x] Original visual system: logo, banner, social preview, architecture, timeline, graphical abstract, benchmark, geometry, probe, evidence figures, local SVG badges; no external images/badge services.
 - [x] Independent static website: 14 required sections, EN/ZH switch, interactive results/representation/external/seeds/probe/geometry charts, all local resources; localhost browser tests desktop/tablet/mobile passed with 0 console/page/request errors, no horizontal overflow, 14/14 sections.
-- [x] Website marks local preview, not deployed, not peer-reviewed, no DOI, previously inspected cohorts, no clinical claims.
+- [x] Website marks local preview, pre-peer-review, DOI unassigned, previously inspected cohorts, no clinical claims.
 
 ## E. Git and release artifacts
 

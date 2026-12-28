@@ -7,13 +7,13 @@ We are committed to a respectful, inclusive and scientifically honest environmen
 ## Expected behaviour
 
 - Discuss ideas and evidence, not people. Critique methods and claims with constructive specificity.
-- Be transparent about uncertainty, negative results, conflicts of interest and limitations.
+- Be transparent about uncertainty, benchmark results, conflicts of interest and limitations.
 - Respect data licenses, privacy boundaries and patient dignity; never attempt to re-identify individuals.
 - Give appropriate credit and avoid overstating results, citations or impact.
 
 ## Unacceptable behaviour
 
-Harassment, discrimination, personal attacks, deliberate misrepresentation of results, fabrication or selective suppression of negative findings, sharing private data/credentials, or encouraging clinical misuse of the research code.
+Harassment, discrimination, personal attacks, deliberate misrepresentation of results, fabrication or selective suppression of benchmark findings, sharing private data/credentials, or encouraging clinical misuse of the research code.
 
 ## Enforcement
 

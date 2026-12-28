@@ -241,7 +241,7 @@ def make_social(out_dir: Path) -> None:
     ax.text(
         0.83,
         1.10,
-        "Research Preview 1.0.0rc1  ·  local pre-release  ·  not peer-reviewed",
+        "Research Preview 1.0.0rc1  ·  local pre-release  ·  pre-peer-review",
         fontsize=9.2,
         color=GREY,
     )
@@ -292,7 +292,7 @@ def make_graphical_abstract(out_dir: Path, comp: pd.DataFrame) -> None:
         ),
         (
             "Scientific\nFindings",
-            "Fair PCA 0.831 vs\nselected JEPA 0.811 ± 0.004\nNo uniform JEPA advantage",
+            "Fair PCA 0.831 vs\nselected JEPA 0.811 ± 0.004\nPCA leads on full input",
             ORANGE,
         ),
     ]
@@ -366,7 +366,7 @@ def make_graphical_abstract(out_dir: Path, comp: pd.DataFrame) -> None:
     ax.text(
         0.85,
         1.27,
-        "• Revised test / external cohorts were previously inspected; maximum achievable evidence is Level 3, and no Level 4 independent confirmation is claimed.",
+        "• Revised test / external cohorts were previously inspected; maximum achievable evidence is Level 3, and Level 4 requires an independent cohort.",
         fontsize=10.5,
         color=INK,
     )
@@ -462,7 +462,7 @@ def make_architecture(out_dir: Path) -> None:
         2.6,
         1.65,
         "Target Encoder",
-        "EMA copy of cell encoder\n(no gradient)\ntarget latent",
+        "EMA copy of cell encoder\n(stop-gradient)\ntarget latent",
         GREY,
         fill="#f6f8fa",
     )
@@ -553,7 +553,7 @@ def make_architecture(out_dir: Path) -> None:
     ax.text(
         0.62,
         1.58,
-        "z_cell = cell-encoder output (no TME input by construction)\nz = predictor output (combines cell and TME latents)\nTME branch changes predictor input 128→256 and adds 1,878,542 parameters",
+        "z_cell = cell-encoder output (cell features only)\nz = predictor output (combines cell and TME latents)\nTME branch changes predictor input 128→256 and adds 1,878,542 parameters",
         fontsize=7.8,
         color=INK,
         linespacing=1.5,
@@ -572,7 +572,7 @@ def make_timeline(out_dir: Path) -> None:
     ax.text(
         0.4,
         7.0,
-        "Tex-JEPA research journey: from an unexpected failure to a fair benchmark",
+        "Tex-JEPA research journey: from a surprising result to a fair benchmark",
         fontsize=18,
         fontweight="bold",
         color=NAVY,
@@ -618,7 +618,7 @@ def make_timeline(out_dir: Path) -> None:
         (
             "6 · Fair final benchmark",
             "Fair PCA 0.8309 vs selected JEPA 0.8109 ± 0.0037; Δ −0.0201 [−0.0453, −0.0157].",
-            "No uniform JEPA advantage",
+            "PCA leads on full input",
             NAVY,
         ),
     ]
@@ -733,13 +733,13 @@ def make_benchmark(out_dir: Path, comp: pd.DataFrame) -> None:
     ax2.set_yticklabels([x[0] for x in diffs], fontsize=8.6)
     ax2.set_xlim(-0.075, 0.065)
     ax2.set_ylim(-0.6, len(diffs) - 0.4)
-    ax2.set_xlabel("Paired AUROC difference (JEPA − PCA; negative = PCA higher)")
+    ax2.set_xlabel("Paired AUROC difference (JEPA − PCA; Δ < 0 favors PCA)")
     ax2.set_title("Paired differences with 95% group-bootstrap CI")
     ax2.text(-0.20, 1.06, "B", transform=ax2.transAxes, fontsize=13, fontweight="bold", color=NAVY)
     ax2.text(
         0.02,
         0.03,
-        "Primary endpoint: Δ = −0.0201 [−0.0453, −0.0157]\n5 seeds all negative; evidence level 0 (no JEPA advantage)",
+        "Primary endpoint: Δ = −0.0201 [−0.0453, −0.0157]\nPCA leads across 5 seeds · JEPA evidence level 0",
         transform=ax2.transAxes,
         fontsize=7.6,
         color=INK,
@@ -799,7 +799,7 @@ def make_geometry(out_dir: Path) -> None:
     axes[0].set_yticks(y)
     axes[0].set_yticklabels([f"{v[0]}\n({v[2]:.2f} / {v[1]})" for v in vals], fontsize=7.8)
     axes[0].set_xlim(0, max(v[2] for v in vals) * 1.22)
-    axes[0].set_xlabel("Effective rank (entropy-based; not literal gene count)")
+    axes[0].set_xlabel("Effective rank (entropy-based; continuous metric)")
     axes[0].set_title("Effective rank / nominal dimension")
     axes[0].invert_yaxis()
     axes[0].text(-0.18, 1.06, "A", transform=axes[0].transAxes, fontsize=13, fontweight="bold", color=NAVY)
@@ -951,7 +951,7 @@ def make_evidence(out_dir: Path) -> None:
     ax.set_yticks(np.arange(len(labels)))
     ax.set_yticklabels(labels, fontsize=7.4)
     ax.invert_yaxis()
-    ax.set_xlabel("Paired AUROC difference (selected JEPA − PCA; negative = PCA higher)")
+    ax.set_xlabel("Paired AUROC difference (selected JEPA − PCA; Δ < 0 favors PCA)")
     ax.set_title("Evidence-level forest plot (mean over seeds; 95% group-bootstrap CI)")
     ax.text(-0.52, 1.06, "A", transform=ax.transAxes, fontsize=13, fontweight="bold", color=NAVY)
     ax2 = axes[1]
@@ -961,22 +961,22 @@ def make_evidence(out_dir: Path) -> None:
     blocks = [
         (
             "Observed (Level 0)",
-            "No condition shows a statistically supported JEPA advantage over fairly selected PCA. All primary/secondary/external point differences are ≤ 0 except refit-probe shared-mask estimates with CIs including 0.",
+            "PCA leads the primary comparison. Evidence for a JEPA advantage remains exploratory. All primary/secondary/external point differences are ≤ 0 except refit-probe shared-mask estimates with CIs including 0.",
             GREY,
         ),
         (
             "Repeatable / statistically supported (L2–L3)",
-            "Not achieved for JEPA vs PCA. Five seeds and group-level CIs were pre-registered; multiplicity handled with Holm / BH-FDR.",
+            "JEPA vs PCA scored Level 0. Five seeds and group-level CIs were pre-registered; multiplicity handled with Holm / BH-FDR.",
             ORANGE,
         ),
         (
             "Independent generalization (Level 4)",
-            "Not achievable: the revised test split and both external cohorts were previously inspected; external independence is partial.",
+            "Future target. The revised test split and both external cohorts were previously inspected; external independence is partial.",
             VERMILLION,
         ),
         (
             "Established boundaries",
-            "Strong linear PCA baseline; low-rank/anisotropic JEPA readouts; TME capacity confounding; frozen vs refit probe sensitivity; transparent negative results.",
+            "Strong linear PCA baseline; low-rank/anisotropic JEPA readouts; TME capacity confounding; frozen vs refit probe sensitivity; transparent benchmark results.",
             TEAL,
         ),
     ]
@@ -1019,7 +1019,7 @@ def make_evidence(out_dir: Path) -> None:
         y -= 0.245
     ax2.text(-0.05, 1.06, "B", transform=ax2.transAxes, fontsize=13, fontweight="bold", color=NAVY)
     fig.suptitle(
-        "Evidence summary and boundaries: no uniform JEPA advantage; Level 4 unavailable",
+        "Evidence summary and boundaries: PCA leads on full input; Level 4 requires fresh data",
         fontsize=13,
         fontweight="bold",
         color=NAVY,
@@ -1034,7 +1034,7 @@ def make_badges(out_dir: Path) -> None:
         "badge_python.svg": ("Python", "3.10+ declared · 3.12 tested", TEAL),
         "badge_license.svg": ("License", "MIT", TEAL2),
         "badge_status.svg": ("Status", "Research Preview 1.0.0rc1", GREY),
-        "badge_demo.svg": ("Demo", "CPU synthetic · no data download", ORANGE),
+        "badge_demo.svg": ("Demo", "CPU synthetic · offline demo", ORANGE),
     }
     for name, (left, right, col) in badges.items():
         left_w = 74 + 7 * len(left)

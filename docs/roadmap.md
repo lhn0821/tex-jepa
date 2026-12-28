@@ -18,7 +18,7 @@
 
 - Causal mechanism experiments on controlled synthetic/observational structures separating representation-geometry effects from dataset/task effects.
 - Generalizable design principles for single-cell self-supervised representations vs strong linear baselines.
-- Community standards for transparent negative results and fair single-cell benchmarking.
+- Community standards for transparent benchmark results and fair single-cell benchmarking.
 
 ## Explicit non-goals
 
