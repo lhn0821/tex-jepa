@@ -117,13 +117,21 @@ def test_original_visual_assets_are_valid_files():
 
 def test_github_workflow_and_community_templates_are_local_and_consistent():
     wf = (ROOT / ".github" / "workflows" / "tests.yml").read_text(encoding="utf-8")
-    assert "pytest -q" in wf and "ruff check ." in wf
-    assert "pip install -e" in wf
+    for needle in ("pytest -q", "ruff check .", "pip install -e", "pip wheel", "texjepa.cli version",
+                   "public_benchmark_summary.py", "test_public_assets_and_docs.py"):
+        assert needle in wf, f"workflow missing step/command: {needle}"
     assert "Not executed on GitHub during local release preparation" in wf
-    for name in ("bug_report.md", "feature_request.md", "question.md"):
+    for name in ("bug_report.yml", "research_question.yml", "feature_request.yml"):
         p = ROOT / ".github" / "ISSUE_TEMPLATE" / name
         assert p.is_file() and len(p.read_text(encoding="utf-8")) > 300, name
-    pr = (ROOT / ".github" / "PULL_REQUEST_TEMPLATE.md").read_text(encoding="utf-8")
+        txt = p.read_text(encoding="utf-8")
+        assert "name:" in txt and "description:" in txt and "body:" in txt
+        assert "labels:" in txt
+    # Note: macOS default filesystem is case-insensitive, so check the tracked path
+    # (not Path.exists on an uppercase variant) when verifying the lowercase template.
+    pr_path = ROOT / ".github" / "pull_request_template.md"
+    assert pr_path.is_file()
+    pr = pr_path.read_text(encoding="utf-8")
     assert "raw human data" in pr.lower() and "pytest" in pr.lower()
     assert "no remote" in " ".join(wf.lower().split()) or "local" in wf.lower()
 

@@ -31,12 +31,20 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e ".[full]"
+      - name: CLI checks
+        run: |
+          python -m texjepa.cli version
+          python -m texjepa.cli validate-config configs/demo.json configs/benchmark/selected_jepa_random_tme.json configs/benchmark/tmeatlas_v6_revised.json
       - name: Public aggregate traceability summary
         run: python scripts/analysis/public_benchmark_summary.py
-      - name: Test suite
+      - name: Core test suite
         run: pytest -q
+      - name: README and public resource/privacy checks
+        run: pytest -q tests/test_public_assets_and_docs.py tests/test_public_website.py tests/test_public_privacy.py
       - name: Lint
         run: ruff check .
+      - name: Wheel build
+        run: python -m pip wheel . --no-deps -w dist/wheels
       - name: CPU synthetic demo
         run: python examples/quickstart.py --out-dir outputs/demo
 

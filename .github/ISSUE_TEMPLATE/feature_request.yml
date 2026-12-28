@@ -1,0 +1,36 @@
+name: Feature or research suggestion
+description: Suggest a fair baseline, diagnostic, evaluation improvement, replication idea or documentation fix
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions are welcome. For new evaluation claims, state the protocol, independent statistical unit, selection procedure and multiplicity plan. Never include raw human data, patient-level information, weights, credentials or private paths.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or research question
+      description: What scientific or engineering gap would this address? Connect it to a public file/table when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful change and how it would be verified.
+    validations:
+      required: true
+  - type: checkboxes
+    id: fairness
+    attributes:
+      label: Scientific integrity checklist
+      options:
+        - label: Keeps PCA or other strong baselines fairly validation-selected.
+          required: true
+        - label: Distinguishes previously inspected cohorts from independent confirmatory data.
+          required: true
+        - label: Does not propose clinical, causal or patient-level claims from these data.
+          required: true
+        - label: Includes no raw human data, weights, patient identifiers, credentials or private paths.
+          required: true

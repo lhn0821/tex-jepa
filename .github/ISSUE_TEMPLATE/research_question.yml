@@ -1,0 +1,34 @@
+name: Research question
+description: Ask about evaluation protocols, public aggregate tables, representation diagnostics or reproducibility
+title: "[Research question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for questions about the controlled protocol, public aggregate tables, notebooks or research claims. Include only public/aggregate/synthetic information; never paste raw human data, patient-level rows, model weights, secrets or private server paths.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to understand or verify? Link the relevant public file or report section if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / what you tried
+      description: Commands, public tables or notebook cells you inspected, and any synthetic-demo output.
+    validations:
+      required: false
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Claim-boundary checklist
+      options:
+        - label: I understand the revised test and external cohorts were previously inspected, and Level 4 independent confirmation is not claimed.
+          required: true
+        - label: I understand labels are expression-derived proxies and no clinical, causal or patient-level claim is supported.
+          required: true
+        - label: I have not included raw human data, patient identifiers, model weights, credentials or private paths.
+          required: true

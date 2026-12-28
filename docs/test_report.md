@@ -18,6 +18,30 @@ Scope: local pre-release verification only; no GitHub Actions run, no remote rep
 
 **24 of 24 validation items passed** with zero failures. Public pytest suite: **102 passed**. `ruff check .`: **All checks passed**. Four notebooks executed cleanly with zero error outputs. Website browser acceptance passed at desktop, tablet and mobile widths in English and Chinese with zero console errors, page errors or failed requests. Privacy scan: **0 sensitive-literal hits** and **0 disallowed data/weight/archive files**. Original research directories: **5 of 5 fingerprints unchanged**.
 
+## Test result classification (final run)
+
+| Category | Count / status | Notes |
+|---|---:|---|
+| **Passed** | **102 pytest tests**; **24/24 validation items**; **13/13** focused README/site tests; **4/4** notebooks; ruff pass; browser acceptance pass | Local working repo and fresh clean env both 102 passed |
+| **Failed** | **0** | No failing public test or validation item |
+| **Skipped** | **0 pytest tests** | Ruff excludes `notebooks/` by configuration (not a test skip); notebooks are separately executed and inspected. No pytest skip/xfail markers are used |
+| **Blocked** | **0** | All required local checks ran; no missing dependency blocked validation |
+| **Not Run** | Python 3.10/3.11; GPU training; real-data training/evaluation; remote GitHub Actions; PyPI network install; public website deployment; GitHub push/remote/release | Explicitly not executed and not claimed; see Limitations |
+
+## Relation to the original 85-test internal research suite
+
+The RC4 research codebase had an internal suite of **85 passing tests**. The public candidate has **102 passing tests** (including parametrized cases), **0 skipped**, **0 failed**. No failing test was deleted to obtain an all-green result: the internal 85-test suite was passing at RC4, and the public suite adapts/extends it.
+
+- **Kept / adapted:** data format/loading/masking/TME; model/loss/metrics; smoke; training/config/CLI; input contracts; train-only HVG/preprocessing isolation; feature manifest/exclusion provenance; label tie/reliability; evaluation protocol metadata; engineering/overwrite/checkpoint/wheel checks; fairness/evaluation-mode checks.
+- **Internal-only tests removed or rewritten because their fixtures/artifacts are intentionally absent from the public candidate (not because of failures):**
+  - `test_split_validation_artifact_consistency` (depended on internal `audit_rc2/` + protected `results/` files) → replaced with public benchmark-table group-disjointness/independence-limit checks.
+  - `test_original_archive_checksums_unchanged` (depended on internal archive checksum manifest) → original-research integrity is verified independently by protected-directory SHA-256 fingerprints during validation.
+  - `test_revised_fairness_artifacts_and_blocked_status` (depended on internal `benchmarks/revised/` synthetic-controlled artifacts) → replaced with public fair-benchmark invariants tests.
+  - Archived-statistics portions of preflight tests/config paths (internal `results/`, `configs/rc2/`, `audit_rc2/`) → adapted to public configs/benchmarks; `preflight_real_data.py` archive mode removed from public script.
+  - Formal-script import test list updated to the public script set; wheel test updated to offline `--no-build-isolation` build; test file names renamed from internal iteration labels to public names.
+- **Added public tests:** evaluation/probe API semantics, public aggregate table traceability/invariants, privacy/secret/data-exclusion scan, website structure/no-external-resources/interactivity, notebook cleanliness/execution, CPU synthetic demo end-to-end, README EN/ZH links/images/bilingual checks, workflow/community template checks, selected public recipe config consistency.
+- Full public test inventory is `tests/` (19 test modules + `conftest.py`/`__init__.py`, 102 test cases including parametrizations).
+
 ## 24-item validation matrix
 
 | # | Check | Status | Key observed evidence |
